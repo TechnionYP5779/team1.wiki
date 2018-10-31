@@ -22,9 +22,9 @@ Hello Team members. Here we will update the schedule for this semester.
 * Week 5:
 * Week 6:
 * Week 7:
-* Week 8:
+* Week 8: Itamar is taking a week off.
 * Week 9:
 * Week 10:
 * Week 11:
 * Week 12:
-* Week 13: Ofir, Matan, Yoav, Shai's week off. 
+* Week 13: Ofir, Matan, Yoav, Shai is taking a week off. 
