@@ -27,4 +27,4 @@ Hello Team members. Here we will update the schedule for this semester.
 * Week 10:
 * Week 11:
 * Week 12:
-* Week 13: Ofir, Matan, Yoav, Shai's week off. 
+* Week 13: Ofir, Matan, Yoav, Shai are taking a week off. 
