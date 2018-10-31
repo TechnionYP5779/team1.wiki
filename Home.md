@@ -1,13 +1,13 @@
 Welcome to the team1 wiki!
 
 # Members:
-* Saifun Naveh (saifun)
-* Ofir Alexi (ofiralexi)
-* Shai Zeevi (shaizeevi)
-* Yoav Zuriel (yoavz1997)
-* Matan Pugach (matanpugach)
-* Itamar Ordani (itamaror)
-* Yarin Shlafir (yarinsh)
+* **Saifun Naveh** (saifun)
+* **Ofir Alexi** (ofiralexi)
+* **Shai Zeevi** (shaizeevi)
+* **Yoav Zuriel** (yoavz1997)
+* **Matan Pugach** (matanpugach)
+* **Itamar Ordani** (itamaror)
+* **Yarin Shlafir** (yarinsh)
 
 # Schedule:
 Hello Team members. Here we will update the schedule for this semester.
