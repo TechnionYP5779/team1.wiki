@@ -10,8 +10,8 @@ Welcome to the team1 wiki!
 * **Yarin Shlafir** (yarinsh)
 
 # Some code for inspiration:
-`while(!success):
-    try.harder()`
+`while(!success)
+    try.harder();`
 
 # Schedule:
 Hello Team members. Here we will update the schedule for this semester.
