@@ -22,7 +22,7 @@ Hello Team members. Here we will update the schedule for this semester.
 * Week 5:
 * Week 6:
 * Week 7:
-* Week 8:
+* Week 8: Itamar is taking a week off.
 * Week 9:
 * Week 10:
 * Week 11:
