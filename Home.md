@@ -16,7 +16,7 @@ Welcome to the team1 wiki!
 # Schedule:
 Hello Team members. Here we will update the schedule for this semester.
 * Week 1: Download Eclipse and open Git accounts. Finish an init project of implementing Goldbach's theorem.
-* Week 2:
+* Week 2: Working with git
 * Week 3:
 * Week 4:
 * Week 5:
@@ -27,4 +27,4 @@ Hello Team members. Here we will update the schedule for this semester.
 * Week 10:
 * Week 11:
 * Week 12:
-* Week 13:
+* Week 13: Ofir is taking a week off.
