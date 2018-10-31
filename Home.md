@@ -9,6 +9,10 @@ Welcome to the team1 wiki!
 * **Itamar Ordani** (itamaror)
 * **Yarin Shlafir** (yarinsh)
 
+# Some code for inspiration:
+`while(**not** success):
+    try.harder()`
+
 # Schedule:
 Hello Team members. Here we will update the schedule for this semester.
 * Week 1: Download Eclipse and open Git accounts. Finish an init project of implementing Goldbach's theorem.
