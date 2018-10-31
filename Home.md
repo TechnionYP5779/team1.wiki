@@ -10,7 +10,7 @@ Welcome to the team1 wiki!
 * **Yarin Shlafir** (yarinsh)
 
 # Some code for inspiration:
-`while(**not** success):
+`while(!success):
     try.harder()`
 
 # Schedule:
