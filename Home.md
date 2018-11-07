@@ -28,3 +28,7 @@ Hello Team members. Here we will update the schedule for this semester.
 * Week 11:
 * Week 12:
 * Week 13: Ofir, Matan, Yoav, and Shai are taking a week off. 
+
+
+# Working hours distribution week #2:
+https://drive.google.com/open?id=1O_vD3EVx9ZUI7kV4apVuOM8eUzJLVagm
