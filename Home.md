@@ -31,4 +31,4 @@ Hello Team members. Here we will update the schedule for this semester.
 
 
 # Working hours distribution week #2:
-https://drive.google.com/open?id=1O_vD3EVx9ZUI7kV4apVuOM8eUzJLVagm
+https://docs.google.com/spreadsheets/d/1eT3CaNBGCdIUB6JH6J6_dEQJqrE4xxS8rUouDw7GAG0/edit?usp=sharing
