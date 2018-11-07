@@ -12,8 +12,8 @@ So far, no resolution was met.
 The team began proposing different ideas, we agreed to come up with a total of at least 3 ideas by next week.
 
 ## **Current ideas:**
-**1. ** Technion helper conversational bot (perhaps with voice interface)
-**2. ** a custom language to create android apps with less boilerplate
+- Technion helper conversational bot (perhaps with voice interface)
+- a custom language to create android apps with less boilerplate
 
 # TOPIC 3: staff member assignment
 The team was assigned staff member Dor Ma'ayan as our instructor/advisor.
