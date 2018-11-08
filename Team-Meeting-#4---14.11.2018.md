@@ -1,4 +1,4 @@
-# Working hours distribution week #3:
+# Working hours distribution week #4:
 | Issue #          | Spent( Minutes) | Still not finished |                                                         |
 |------------------|-----------------|--------------------|---------------------------------------------------------|
 | 39               | 0               |                    | Fix idiomaticTest                                       |
