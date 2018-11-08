@@ -1,5 +1,4 @@
-# **Team meeting quote:**
-> Talent wins games, but teamwork and intelligence win championships.
+##> "Talent wins games, but teamwork and intelligence win championships."
 
 # **Meeting Goals:**
 introductory issues such as choosing an idea
