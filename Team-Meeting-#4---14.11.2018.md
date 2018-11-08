@@ -1,27 +1,27 @@
 # Working hours distribution week #3:
 | Issue #          | Spent( Minutes) | Still not finished |                                                         |
 |------------------|-----------------|--------------------|---------------------------------------------------------|
-| 39               | 0               |                    | Prepare team wiki                                       |
-| 40               | 0               |                    | Prepare all team members to work                        |
-| 41               | 0               |                    | Git Introduction                                        |
-| 42               | 0               |                    | Git Introduction                                        |
-| 43               | 0               |                    | Git Introduction                                        |
-| 44               | 0               |                    | Git Introduction                                        |
-| 45               | 0               |                    | Git Introduction                                        |
-| 46               | 0               |                    | Git Introduction                                        |
-| 47               | 0               |                    | Schedule for the semester                               |
-| 48               | 0               |                    | Git Introduction                                        |
-| 49               | 0               |                    | MVN structure                                           |
-| 50               | 0               |                    | Setup continious intrudction                            |
-| 51               | 0               |                    | Kill dead packages                                      |
-| 52               | 0               |                    | Bool Test                                               |
-| 53               | 0               |                    | Box Test                                                |
-| 54               | 0               |                    | Idiomatic Test                                          |
-| 55               | 0               |                    | Int Test                                                |
-| 56               | 0               |                    | Pair Test                                               |
-| 57               | 0               |                    | Range Test                                              |
-| 58               | 0               |                    | Statisitcs test                                         |
-| 59               | 0               |                    | Statisitcs test                                         |
+| 39               | 0               |                    | Fix idiomaticTest                                       |
+| 40               | 0               |                    | Define bot idea                                         |
+| 41               | 0               |                    | Propose more ideas (at least two more)                  |                     
+| 42               | 0               |                    | Summarize team meeting 11/7                             |           
+| 43               | 0               |                    | Refactor use of assertions                              |         
+| 44               | 0               |                    | Define class range using tdd                            |            
+| 45               | 0               |                    | tdd - arithemtical progression over BigInteger          |                              
+| 46               | 0               |                    | tdd - recangles in the plane                            |           
+| 47               | 0               |                    | tdd - list of pairs of real numbers                     |          
+| 48               | 0               |                    | apply all spartanization tips                           |             
+| 49               | 0               |                    | fix repo size                                           |
+| 50               | 0               |                    | fix the project setup to use java level 10 at least     |                       
+| 51               | 0               |                    | move SingletonTest to its correct place                 |                     
+| 52               | 0               |                    | fix name of SingletonTest                               |                
+| 53               | 0               |                    | Mark all duplicate issues with the label duplicate      |
+| 54               | 0               |                    | move all inner TEST classes to the test hierarchy       |                                  
+| 55               | 0               |                    | Use TDD to develop a function iterables.alternate       |                                        
+| 56               | 0               |                    | Mange the Issues' Time Table                            |                    
+| 57               | 0               |                    | Make sure all closed issues have an assignee            |                             
+| 58               | 0               |                    | use TDD to define class angle                           |              
+| 59               | 0               |                    | Create and fill the issue time distribution for week #4 |                                   
 |                  |                 |                    |                                                         |
-| Total in minutes | 908             | 120                | 1028                                                    |
-| Total in hours   | 15.13333333     | 2                  | 17.13333333                                             |
+| Total in minutes | 0               | 0                  | 0                                                       |
+| Total in hours   | 0               |                    | 0                                                       |
