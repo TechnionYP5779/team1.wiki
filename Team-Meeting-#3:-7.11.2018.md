@@ -53,7 +53,7 @@ The team was assigned staff member Dor Ma'ayan as our instructor/advisor.
 | 26               | 5               |                    | nil Test                                                |
 | 27               | 20              |                    | singelton test                                          |
 | 28               |                 | 40                 | consolidate class Wrapper into Outer                    |
-| 29               | 0               |                    | Covrage                                                 |
+| 29               | 0               |                    | Coverage                                                 |
 | 30               |                 | 80                 | Move all non-general-purpose code to il.org.spartan.etc |
 | 31               | 2               |                    | Move enum file                                          |
 | 32               | 2               |                    | Move function read to file                              |
