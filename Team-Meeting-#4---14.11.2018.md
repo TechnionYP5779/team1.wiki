@@ -17,7 +17,7 @@
 | 52               | 0               |                    | fix name of SingletonTest                               |                
 | 53               | 0               |                    | Mark all duplicate issues with the label duplicate      |
 | 54               | 0               |                    | move all inner TEST classes to the test hierarchy       |                                  
-| 55               | 0               |                    | Use TDD to develop a function iterables.alternate       |                                        
+| 55               | 60              |                    | Use TDD to develop a function iterables.alternate       |                                        
 | 56               | 2               |                    | Mange the Issues' Time Table                            |                    
 | 57               | 0               |                    | Make sure all closed issues have an assignee            |                             
 | 58               | 0               |                    | use TDD to define class angle                           |              
