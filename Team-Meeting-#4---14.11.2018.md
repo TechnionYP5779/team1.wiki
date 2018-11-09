@@ -2,18 +2,19 @@
 | Issue #          | Spent( Minutes) | Still not finished |                                                         |
 |------------------|-----------------|--------------------|---------------------------------------------------------|
 | 39               | 0               |                    | Fix idiomaticTest                                       |
+| 11               | 120             |                    | MVN STRUCTURE                                           |
 | 40               | 0               |                    | Define bot idea                                         |
 | 41               | 0               |                    | Propose more ideas (at least two more)                  |                     
 | 42               | 0               |                    | Summarize team meeting 11/7                             |           
-| 43               | 0               |                    | Refactor use of assertions                              |         
+| 43               | 40              |                    | Refactor use of assertions                              |         
 | 44               | 0               |                    | Define class range using tdd                            |            
 | 45               | 0               |                    | tdd - arithemtical progression over BigInteger          |                              
 | 46               | 0               |                    | tdd - recangles in the plane                            |           
 | 47               | 0               |                    | tdd - list of pairs of real numbers                     |          
 | 48               | 0               |                    | apply all spartanization tips                           |             
-| 49               | 0               |                    | fix repo size                                           |
-| 50               | 0               |                    | fix the project setup to use java level 10 at least     |                       
-| 51               | 0               |                    | move SingletonTest to its correct place                 |                     
+| 49               | 50              |                    | fix repo size                                           |
+| 50               | 120             |                    | fix the project setup to use java level 10 at least     |                       
+| 51               | 1               |                    | move SingletonTest to its correct place                 |                     
 | 52               | 0               |                    | fix name of SingletonTest                               |                
 | 53               | 0               |                    | Mark all duplicate issues with the label duplicate      |
 | 54               | 0               |                    | move all inner TEST classes to the test hierarchy       |                                  
