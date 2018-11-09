@@ -1,3 +1,6 @@
+> **"It's not the hours you put in your work that counts, it's the work you put in the hours."**
+
+
 # Working hours distribution week #4:
 | Issue #          | Spent( Minutes) | Still not finished |                                                         |
 |------------------|-----------------|--------------------|---------------------------------------------------------|
