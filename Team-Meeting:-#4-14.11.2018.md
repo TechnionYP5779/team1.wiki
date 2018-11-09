@@ -11,7 +11,7 @@
 | 42               | 0               |                    | Summarize team meeting 11/7                             |           
 | 43               | 40              |                    | Refactor use of assertions                              |         
 | 44               | 0               |                    | Define class range using tdd                            |            
-| 45               | 0               |                    | tdd - arithemtical progression over BigInteger          |                              
+| 45               | 240             |                    | tdd - arithemtical progression over BigInteger          |                              
 | 46               | 0               |                    | tdd - recangles in the plane                            |           
 | 47               | 0               |                    | tdd - list of pairs of real numbers                     |          
 | 48               | 0               |                    | apply all spartanization tips                           |             
