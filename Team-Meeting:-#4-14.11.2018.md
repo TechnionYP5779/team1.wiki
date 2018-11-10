@@ -2,7 +2,7 @@
 
 
 # Working hours distribution week #4:
-| Issue #          | Spent( Minutes) | Still not finished |                                                              |
+| Issue #          | Spent (Minutes) | Still not finished |                                                              |
 |------------------|-----------------|--------------------|--------------------------------------------------------------|
 | 39               | 0               |                    | Fix idiomaticTest                                            |
 | 11               | 120             |                    | MVN STRUCTURE                                                |
