@@ -25,11 +25,11 @@
 | 56               | 2               |                    | Mange the Issues' Time Table                                 |                    
 | 57               | 0               |                    | Make sure all closed issues have an assignee                 |                             
 | 58               | 0               |                    | use TDD to define class angle                                |              
-| 59               | 0               |                    | Create and fill the issue time distribution for week #4      |
+| 59               | 5               |                    | Create and fill the issue time distribution for week #4      |
 | 60               | 0               |                    | Make sure all issues, including closed ones, have milestones |
 | 61               | 0               |                    | Fix warnings                                                 |
 | 63               | 5               |                    | Clean run of tests                                           |
 | 65               | 0               |                    | Fix 2 failed tests                                           |
 |                  |                 |                    |                                                              |
-| Total in minutes | 834             | 0                  |                                                              |
-| Total in hours   | 13.9            | 0                  |                                                              |
+| Total in minutes | 839             | 0                  |                                                              |
+| Total in hours   | 13.98           | 0                  |                                                              |
