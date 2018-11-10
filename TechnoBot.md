@@ -10,4 +10,4 @@ Some of the features we thought about include:
 8. Getting information about which courses are prerequisites to a course, and to which courses a course is a prerequisite.
 9. Where my friend are? This feature allows a student to know where in the campus his friends are currently, of course after they agree to share this information.
 10. Maybe think of adding a feature of helping to plan the degree - in which semester to take which courses, what can a student take instead if he decides to postpone taking a course - optimized with prerequisites and the length of the degree.
-11. Free food live updated 
+11. Free food live updated - Because why not?
