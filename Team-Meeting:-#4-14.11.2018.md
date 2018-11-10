@@ -13,7 +13,7 @@
 | 44               | 0               |                    | Define class range using tdd                                 |            
 | 45               | 240             |                    | tdd - arithemtical progression over BigInteger               |                              
 | 46               | 0               |                    | tdd - recangles in the plane                                 |           
-| 47               | 0               |                    | tdd - list of pairs of real numbers                          |          
+| 47               | 180             |                    | tdd - list of pairs of real numbers                          |          
 | 48               | 0               |                    | apply all spartanization tips                                |             
 | 49               | 50              |                    | fix repo size                                                |
 | 50               | 120             |                    | fix the project setup to use java level 10 at least          |                       
@@ -31,5 +31,5 @@
 | 63               | 5               |                    | Clean run of tests                                           |
 | 65               | 0               |                    | Fix 2 failed tests                                           |
 |                  |                 |                    |                                                              |
-| Total in minutes | 654             | 0                  |                                                              |
-| Total in hours   | 10.9            | 0                  |                                                              |
+| Total in minutes | 834             | 0                  |                                                              |
+| Total in hours   | 13.9            | 0                  |                                                              |
