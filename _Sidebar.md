@@ -7,7 +7,7 @@
   * [Week #3 ; 7.11.2018][meeting_3]
   * [Week #4 ; 14.11.2018][meeting_4]
 * Ideas For the Project
-  * [Technion Bot]
+  * [TechnoBot]
 
 [home]: https://github.com/TechnionYP5779/team1/wiki 
 [projectideas]: https://github.com/TechnionYP5779/team1/wiki/Ideas-For-the-Project 
