@@ -1,7 +1,0 @@
-Our idea is to develop a conversational bot, called the TechoBot, which will help Technion students with all their school needs!
-Some of the features we thought about include:
-1. Navigation around the campus - Given the start and end points, the TechoBot will guide you to find any building, auditorium or cafeteria in the Technion
-2. Setting remainder to register to courses - The date in which the registration opens up varies each semester, so the TechoBot will be able to remind you to register
-3. Finding courses according to your needs or interests - Using the TechoBot you will be able to find courses according to the field, the number of points, the type of course and even finding courses without tests!
-4. Finding important people's email and telephone numbers - Each faculty has its own site with plenty of numbers and emails. Asking the TechoBot for a specific person email address or number is far easier.
-5. Running statistics - In the current situation, only some faculties provide their students with a system to know which courses they have left and the number of points they should complete. Integrating the faculties' catalog and the students' grade sheet will help to manage the rest of the degree way easier.
