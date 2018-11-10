@@ -27,5 +27,5 @@
 | 58               | 0               |                    | use TDD to define class angle                           |              
 | 59               | 0               |                    | Create and fill the issue time distribution for week #4 |                                   
 |                  |                 |                    |                                                         |
-| Total in minutes | 393             | 0                  |                                                         |
-| Total in hours   | 0               | 0                  |                                                         |
+| Total in minutes | 633             | 0                  |                                                         |
+| Total in hours   | 10.5            | 0                  |                                                         |
