@@ -15,4 +15,4 @@
 [sharedDocs]: https://github.com/TechnionYP5779/team1/wiki/Shared-Documents
 [meeting_3]: https://github.com/TechnionYP5779/team1/wiki/Team-Meeting:-%233-7.11.2018
 [meeting_4]: https://github.com/TechnionYP5779/team1/wiki/Team-Meeting:-%234-14.11.2018
-[Technion Bot]: https://github.com/TechnionYP5779/team1/wiki/TechnoBot
+[TechnoBot]: https://github.com/TechnionYP5779/team1/wiki/TechnoBot
