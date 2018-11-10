@@ -6,7 +6,7 @@
 |------------------|-----------------|--------------------|--------------------------------------------------------------|
 | 39               | 0               |                    | Fix idiomaticTest                                            |
 | 11               | 120             |                    | MVN STRUCTURE                                                |
-| 40               | 0               |                    | Define bot idea                                              |
+| 40               | 10              |                    | Define bot idea                                              |
 | 41               | 0               |                    | Propose more ideas (at least two more)                       |                     
 | 42               | 10              |                    | Summarize team meeting 11/7                                  |           
 | 43               | 40              |                    | Refactor use of assertions                                   |         
@@ -31,5 +31,5 @@
 | 63               | 5               |                    | Clean run of tests                                           |
 | 65               | 0               |                    | Fix 2 failed tests                                           |
 |                  |                 |                    |                                                              |
-| Total in minutes | 839             | 0                  |                                                              |
-| Total in hours   | 13.98           | 0                  |                                                              |
+| Total in minutes | 849             | 0                  |                                                              |
+| Total in hours   | 14.15           | 0                  |                                                              |
