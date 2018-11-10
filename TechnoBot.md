@@ -8,6 +8,6 @@ Some of the features we thought about include:
 6. Working hours of Technion businesses, such as the gym, the swimming pool, restaurants, and even the secretaries all over the campus. 
 7. Running statistics - In the current situation, only some faculties provide their students with a system to know which courses they have left and the number of points they should complete. Integrating the faculties' catalog and the students' grade sheet will help to manage the rest of the degree way easier.
 8. Getting information about which courses are prerequisites to a course, and to which courses a course is a prerequisite.
-9. Where my friend are? This feature allows a student to know where in the campus his friends are currently, of course after they agree to share this information.
+9. Where my friend are? This feature allows a student to know where in the campus her friends are currently.
 10. Maybe think of adding a feature of helping to plan the degree - in which semester to take which courses, what can a student take instead if he decides to postpone taking a course - optimized with prerequisites and the length of the degree.
 11. Free food live updated - Because why not?
