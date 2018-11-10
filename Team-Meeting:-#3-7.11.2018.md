@@ -23,7 +23,7 @@ The team began proposing different ideas, we agreed to come up with a total of a
 The team was assigned staff member Dor Ma'ayan as our instructor/advisor.
 
 # Working hours distribution week #3:
-| Issue #          | Spent( Minutes) | Still not finished |                                                         |
+| Issue #          | Spent (Minutes) | Still not finished |                                                         |
 |------------------|-----------------|--------------------|---------------------------------------------------------|
 | 1                | 20              |                    | Prepare team wiki                                       |
 | 2                | 120             |                    | Prepare all team members to work                        |
