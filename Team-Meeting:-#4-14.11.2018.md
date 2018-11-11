@@ -13,7 +13,7 @@
 | 44               | 0               |                    | Define class range using tdd                                 |            
 | 45               | 240             |                    | tdd - arithemtical progression over BigInteger               |                              
 | 46               | 0               |                    | tdd - recangles in the plane                                 |           
-| 47               | 180             |                    | tdd - list of pairs of real numbers                          |          
+| 47               | 240             |                    | tdd - list of pairs of real numbers                          |          
 | 48               | 0               |                    | apply all spartanization tips                                |             
 | 49               | 50              |                    | fix repo size                                                |
 | 50               | 120             |                    | fix the project setup to use java level 10 at least          |                       
@@ -27,9 +27,9 @@
 | 58               | 60              |                    | use TDD to define class angle                                
 | 59               | 5               |                    | Create and fill the issue time distribution for week #4      |
 | 60               | 0               |                    | Make sure all issues, including closed ones, have milestones |
-| 61               | 0               |                    | Fix warnings                                                 |
+| 61               | 10              |                    | Fix warnings                                                 |
 | 63               | 5               |                    | Clean run of tests                                           |
 | 65               | 0               |                    | Fix 2 failed tests                                           |
 |                  |                 |                    |                                                              |
-| Total in minutes | 909             | 0                  |                                                              |
-| Total in hours   | 15.15           | 0                  |                                                              |
+| Total in minutes | 979             | 0                  |                                                              |
+| Total in hours   | 16.32           | 0                  |                                                              |
