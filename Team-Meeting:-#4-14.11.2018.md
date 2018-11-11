@@ -24,12 +24,12 @@
 | 55               | 60              |                    | Use TDD to develop a function iterables.alternate            |                                        
 | 56               | 2               |                    | Mange the Issues' Time Table                                 |                    
 | 57               | 0               |                    | Make sure all closed issues have an assignee                 |                             
-| 58               | 0               |                    | use TDD to define class angle                                |              
+| 58               | 60              |                    | use TDD to define class angle                                
 | 59               | 5               |                    | Create and fill the issue time distribution for week #4      |
 | 60               | 0               |                    | Make sure all issues, including closed ones, have milestones |
 | 61               | 0               |                    | Fix warnings                                                 |
 | 63               | 5               |                    | Clean run of tests                                           |
 | 65               | 0               |                    | Fix 2 failed tests                                           |
 |                  |                 |                    |                                                              |
-| Total in minutes | 849             | 0                  |                                                              |
-| Total in hours   | 14.15           | 0                  |                                                              |
+| Total in minutes | 909             | 0                  |                                                              |
+| Total in hours   | 15.15           | 0                  |                                                              |
