@@ -20,7 +20,7 @@
 | 51               | 1               |                    | move SingletonTest to its correct place                      |                     
 | 52               | 1               |                    | fix name of SingletonTest                                    |                
 | 53               | 5               |                    | Mark all duplicate issues with the label duplicate           |
-| 54               | 0               |                    | move all inner TEST classes to the test hierarchy            |                                  
+| 54               | 60               |                    | move all inner TEST classes to the test hierarchy           |                                  
 | 55               | 60              |                    | Use TDD to develop a function iterables.alternate            |                                        
 | 56               | 2               |                    | Mange the Issues' Time Table                                 |                    
 | 57               | 0               |                    | Make sure all closed issues have an assignee                 |                             
@@ -29,7 +29,7 @@
 | 60               | 0               |                    | Make sure all issues, including closed ones, have milestones |
 | 61               | 10              |                    | Fix warnings                                                 |
 | 63               | 5               |                    | Clean run of tests                                           |
-| 65               | 0               |                    | Fix 2 failed tests                                           |
+| 65               | 10              |                    | Fix 2 failed tests                                           |
 |                  |                 |                    |                                                              |
-| Total in minutes | 979             | 0                  |                                                              |
-| Total in hours   | 16.32           | 0                  |                                                              |
+| Total in minutes | 1049            | 0                  |                                                              |
+| Total in hours   | 17.43           | 0                  |                                                              |
