@@ -14,13 +14,13 @@
 | 45               | 240             |                    | tdd - arithemtical progression over BigInteger               |                              
 | 46               | 0               |                    | tdd - recangles in the plane                                 |           
 | 47               | 240             |                    | tdd - list of pairs of real numbers                          |          
-| 48               | 0               |                    | apply all spartanization tips                                |             
+| 48               | 10              |                    | apply all spartanization tips                                |
 | 49               | 50              |                    | fix repo size                                                |
 | 50               | 120             |                    | fix the project setup to use java level 10 at least          |                       
 | 51               | 1               |                    | move SingletonTest to its correct place                      |                     
 | 52               | 1               |                    | fix name of SingletonTest                                    |                
 | 53               | 5               |                    | Mark all duplicate issues with the label duplicate           |
-| 54               | 60               |                    | move all inner TEST classes to the test hierarchy           |                                  
+| 54               | 60              |                    | move all inner TEST classes to the test hierarchy            |                                  
 | 55               | 60              |                    | Use TDD to develop a function iterables.alternate            |                                        
 | 56               | 2               |                    | Mange the Issues' Time Table                                 |                    
 | 57               | 0               |                    | Make sure all closed issues have an assignee                 |                             
@@ -31,5 +31,5 @@
 | 63               | 5               |                    | Clean run of tests                                           |
 | 65               | 10              |                    | Fix 2 failed tests                                           |
 |                  |                 |                    |                                                              |
-| Total in minutes | 1049            | 0                  |                                                              |
-| Total in hours   | 17.48           | 0                  |                                                              |
+| Total in minutes | 1059            | 0                  |                                                              |
+| Total in hours   | 17.65           | 0                  |                                                              |
