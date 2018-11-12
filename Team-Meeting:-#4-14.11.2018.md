@@ -5,14 +5,14 @@
 | Issue #          | Spent (Minutes) | Still not finished |                                                              |
 |------------------|-----------------|--------------------|--------------------------------------------------------------|
 | 39               | 0               |                    | Fix idiomaticTest                                            |
-| 11               | 120             |                    | MVN STRUCTURE                                                |
+| 11               | 120             |                    | MVN structure                                                |
 | 40               | 10              |                    | Define bot idea                                              |
 | 41               | 0               |                    | Propose more ideas (at least two more)                       |                     
 | 42               | 10              |                    | Summarize team meeting 11/7                                  |           
 | 43               | 40              |                    | Refactor use of assertions                                   |         
 | 44               | 240             |                    | Define class range using tdd                                 |            
-| 45               | 240             |                    | tdd - arithemtical progression over BigInteger               |                              
-| 46               | 0               |                    | tdd - recangles in the plane                                 |           
+| 45               | 240             |                    | tdd - arithmetical progression over BigInteger               |                              
+| 46               | 0               |                    | tdd - rectangles in the plane                                 |           
 | 47               | 240             |                    | tdd - list of pairs of real numbers                          |          
 | 48               | 10              |                    | apply all spartanization tips                                |
 | 49               | 50              |                    | fix repo size                                                |
