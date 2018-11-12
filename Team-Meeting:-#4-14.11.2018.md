@@ -10,7 +10,7 @@
 | 41               | 0               |                    | Propose more ideas (at least two more)                       |                     
 | 42               | 10              |                    | Summarize team meeting 11/7                                  |           
 | 43               | 40              |                    | Refactor use of assertions                                   |         
-| 44               | 0               |                    | Define class range using tdd                                 |            
+| 44               | 240             |                    | Define class range using tdd                                 |            
 | 45               | 240             |                    | tdd - arithemtical progression over BigInteger               |                              
 | 46               | 0               |                    | tdd - recangles in the plane                                 |           
 | 47               | 240             |                    | tdd - list of pairs of real numbers                          |          
