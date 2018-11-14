@@ -4,7 +4,7 @@
 * Get an approval to our idea for the project
 * Stream some more ideas so we have a choice
 
-# Working hours distribution week #4:
+# Working hours distribution week #5:
 | Issue #          | Spent (Minutes) | Still not finished |                                                              |
 |------------------|-----------------|--------------------|--------------------------------------------------------------|
 | 66               | 0               |                    | |
