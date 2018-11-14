@@ -19,4 +19,4 @@ Then, one needs to connect the messenger of a page to a specific URL. The aforem
 
 Supposedly, it is possible to direct to wit.api analysis to that URL as well. Making the development as portable and flexible as possible.
 
-### **example starter bot ** https://github.com/hartleybrody/fb-messenger-bot/
+### example starter bot  https://github.com/hartleybrody/fb-messenger-bot/
