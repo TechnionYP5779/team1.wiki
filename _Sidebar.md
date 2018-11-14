@@ -10,6 +10,7 @@
 * Ideas For the Project
   * [TechnoBot]
     * Technologies
+        * [Platform Comparison][PlatformComparison]
         * [Facebook Bot][Facebook api]
         * [Google Bot][Google_BOT]
         * [Telegram Bot][Telegram_BOT]
@@ -32,3 +33,4 @@
 [Telegram_BOT]:https://github.com/TechnionYP5779/team1/wiki/Telegram-Bot
 [Azure_BOT]:https://github.com/TechnionYP5779/team1/wiki/Azure-Bot
 [PushProcedure]:https://github.com/TechnionYP5779/team1/wiki/Code-Submission-Procedure
+[PlatformComparison]:https://github.com/TechnionYP5779/team1/wiki/Comparison-between-Bot-APIs
