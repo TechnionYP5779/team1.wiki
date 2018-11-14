@@ -10,7 +10,7 @@
   * [TechnoBot]
     * Technologies
         * [Facebook Integrated Bot][Facebook api]
-        * [Google Integrated Bot]
+        * [Google Integrated Bot][Google_BOT]
         * [Telegram Integrated Bot]
         * [Azure Integrated Bot]
     * [Extract Information][Data Bases]
