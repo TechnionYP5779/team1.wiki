@@ -5,6 +5,7 @@
 * Team Meetings & Hours Schedule
   * [Week #3 ; 7.11.2018][meeting_3]
   * [Week #4 ; 14.11.2018][meeting_4]
+  * [Week #5 ; 22.11.2018][meeting_5]
 * Ideas For the Project
   * [TechnoBot]
 
@@ -13,4 +14,5 @@
 [sharedDocs]: https://github.com/TechnionYP5779/team1/wiki/Shared-Documents
 [meeting_3]: https://github.com/TechnionYP5779/team1/wiki/Team-Meeting:-%233-7.11.2018
 [meeting_4]: https://github.com/TechnionYP5779/team1/wiki/Team-Meeting:-%234-14.11.2018
+[meeting_5]: https://github.com/TechnionYP5779/team1/wiki/Week-%235;-22.11.2018
 [TechnoBot]: https://github.com/TechnionYP5779/team1/wiki/TechnoBot
