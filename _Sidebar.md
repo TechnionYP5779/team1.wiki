@@ -9,11 +9,11 @@
 * Ideas For the Project
   * [TechnoBot]
     * Technologies
-        * [Facebook Integrated Bot][Facebook api]
-        * [Google Integrated Bot][Google_BOT]
-        * [Telegram Integrated Bot]
-        * [Azure Integrated Bot]
-    * [Extract Information][Data Bases]
+        * [Facebook Bot][Facebook api]
+        * [Google Bot][Google_BOT]
+        * [Telegram Bot]
+        * [Azure Bot]
+    * [Extracting Information][Data Bases]
 
 
 
