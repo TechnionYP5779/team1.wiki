@@ -1,5 +1,6 @@
 # Yearly Project: Team 1 
 * [Home][home] 
+* [Push Procedure][PushProcedure]
 * [Setup Travis CI][travisCI] 
 * [Shared Documents][sharedDocs] 
 * Team Meetings & Hours Schedule
@@ -30,3 +31,4 @@
 [Google_BOT]:https://github.com/TechnionYP5779/team1/wiki/Google-Asisstant-Bots
 [Telegram_BOT]:https://github.com/TechnionYP5779/team1/wiki/Telegram-Bot
 [Azure_BOT]:https://github.com/TechnionYP5779/team1/wiki/Azure-Bot
+[
