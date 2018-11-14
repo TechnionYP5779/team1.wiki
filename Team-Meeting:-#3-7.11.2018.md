@@ -52,9 +52,9 @@ The team was assigned staff member Dor Ma'ayan as our instructor/advisor.
 | 25               | 20              |                    | is test                                                 |
 | 26               | 5               |                    | nil Test                                                |
 | 27               | 20              |                    | singelton test                                          |
-| 28               |                 | 40                 | consolidate class Wrapper into Outer                    |
+| 28               | 30              | 40                 | consolidate class Wrapper into Outer                    |
 | 29               | 0               |                    | Coverage                                                 |
-| 30               |                 | 80                 | Move all non-general-purpose code to il.org.spartan.etc |
+| 30               | 60              | 80                 | Move all non-general-purpose code to il.org.spartan.etc |
 | 31               | 2               |                    | Move enum file                                          |
 | 32               | 2               |                    | Move function read to file                              |
 | 33               | 2               |                    | Turn file to class                                      |
@@ -64,5 +64,5 @@ The team was assigned staff member Dor Ma'ayan as our instructor/advisor.
 | 37               | 20              |                    | Make sure all code is spartinized                       |
 | 38               | 30              |                    | Make sure there are no warning                          |
 |                  |                 |                    |                                                         |
-| Total in minutes | 908             | 120                | 1028                                                    |
-| Total in hours   | 15.13333333     | 2                  | 17.13333333                                             |
+| Total in minutes | 998             | 120                | 1028                                                    |
+| Total in hours   | 16.63333333     | 2                  | 17.13333333                                             |
