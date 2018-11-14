@@ -16,6 +16,6 @@ http://chatbot.sohelamin.com/
 
 
 ### Example bot reference:
-    * sohelamin's chatbot: https://github.com/sohelamin/chatbot
-    * ddsky's chatbot: https://github.com/ddsky/chatbot
-    * moondroid's ChatBot: https://github.com/moondroid/ChatBot
+ * sohelamin's chatbot: https://github.com/sohelamin/chatbot
+ * ddsky's chatbot: https://github.com/ddsky/chatbot
+ * moondroid's ChatBot: https://github.com/moondroid/ChatBot
