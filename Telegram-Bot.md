@@ -1,26 +1,20 @@
-Recommended Platform: Google’s Dialogflow
-(previously API.ai)
-https://www.dialogflow.
-
-![](https://user-images.githubusercontent.com/37834992/48470174-61e3eb80-e7f9-11e8-8854-1fed91fb16ea.png)
-
-In this image, Dialog flow is the second column to the right.
+The Bot API is an HTTP-based interface created for developers keen on building bots for Telegram.
 
 -------------------------------------------
-**User's Interaction** : Google Assistant. ( Hebrew not supported. English does )
-User's talk with the assistant by saying "Hey Google, talk to BotName" and from that point, the users is feeding input into our bot.
-Dialogflow also has one-click integrations to many leading messaging channels like Facebook Messenger, Line, Viber and Telegram.
+**User's Interaction** :
+All queries to the Telegram Bot API must be served over HTTPS and need to be presented in this form: https://api.telegram.org/bot<token>/METHOD_NAME. Like this for example:
+
+https://api.telegram.org/bot123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11/getMe
+
+support GET and POST HTTP methods. Also, supports four ways of passing parameters in Bot API requests:
+* URL query string
+* application/x-www-form-urlencoded
+* application/json (except for uploading files)
+* multipart/form-data (use to upload files)
 
 -------------------------------------------
-**Intent and Entities :**
-Intent contains phrases that user can say and their responses to be returned.
-Training Phrases are the sentences that are used to trigger intent, training phrases can contain data that are extracted using entities
+**API :**
+There are two mutually exclusive ways of receiving updates for your bot — the getUpdates(This method is for receiving incoming updates using long polling (wiki). An Array of Update objects is returned)  method on one hand and Webhooks (A webhook (also called a web callback or HTTP push API) is a way for an app to provide other applications with real-time information) on the other. Incoming updates are stored on the server until the bot receives them either way, but they will not be kept longer than 24 hours.
+The API contains many available types. All types used in the Bot API responses are represented as JSON-objects.
+All methods in the Bot API are case-insensitive(support GET and POST HTTP methods). Use either URL query string or application/json or application/x-www-form-urlencoded or multipart/form-data for passing parameters in Bot API requests.
 
-Entities are the data that is extracted from the user query
-
--------------------------------------------
-**Integration with servers:**
-Fulfilment let your agent connect with your server or cloud function
-Primarly , supported with code written in Node.js . Might have support for Java and Python with open-sources and SDKs like:
-https://github.com/dialogflow/fulfillment-weather-python
-https://medium.com/@froger_mcs/building-google-actions-with-java-696cffedbd01
