@@ -1,2 +1,2 @@
-> **The best and most beautiful things in the world cannot be seen or even touched**
+> **when you don't create things, you become defined by your tastes rather than the code**
 
