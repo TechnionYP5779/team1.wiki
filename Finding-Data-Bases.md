@@ -20,4 +20,5 @@ Using the full catalog, found in https://ugportal.net.technion.ac.il/files/2018/
 
 ## Feature 8 - Courses' prerequisites
 Parsing the page of the specific course https://ug3.technion.ac.il/rishum/course/******/****** where the first group of asterisks is the course number and the second is the semester number in the format of YYYY0N and N is between 1 to 3.
-Given the course's page, the prerequisites are listed
+Given the course's page, the prerequisites are listed.
+The other direction can be calculated by going over the other courses the **same faculty** offers, and check their prerequisites.
