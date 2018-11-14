@@ -13,6 +13,7 @@
         * [Google Bot][Google_BOT]
         * [Telegram Bot]
         * [Azure Bot]
+        * [Implementing Bot]
     * [Extracting Information][Data Bases]
 
 
