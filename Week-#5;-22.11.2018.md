@@ -5,6 +5,7 @@
 * Stream some more ideas so we have a choice
 * Agree on a work distribution method
 * Search technologies for the project
+* Finding data bases!
 
 # Working hours distribution week #5:
 | Issue #          | Spent (Minutes) | Still not finished |                                                              |
