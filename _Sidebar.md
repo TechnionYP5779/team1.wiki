@@ -18,4 +18,4 @@
 [meeting_5]: https://github.com/TechnionYP5779/team1/wiki/Week-%235;-22.11.2018
 [TechnoBot]: https://github.com/TechnionYP5779/team1/wiki/TechnoBot
 [Facebook api]: https://github.com/TechnionYP5779/team1/wiki/Reviewing-Facebook-API-for-bot-development
-[Facebook api]: https://github.com/TechnionYP5779/team1/wiki/Finding-Data-Bases
+[Data Bases]: https://github.com/TechnionYP5779/team1/wiki/Finding-Data-Bases
