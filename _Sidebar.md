@@ -8,8 +8,12 @@
   * [Week #5 ; 22.11.2018][meeting_5]
 * Ideas For the Project
   * [TechnoBot]
-    * [Facebook api]
-    * [Data Bases]
+    * Technologies
+        * [Facebook Integrated Bot][Facebook api]
+        * [Google Integrated Bot]
+        * [Telegram Integrated Bot]
+        * [Azure Integrated Bot]
+    * [Extract Information][Data Bases]
 
 
 
@@ -22,3 +26,4 @@
 [TechnoBot]: https://github.com/TechnionYP5779/team1/wiki/TechnoBot
 [Facebook api]: https://github.com/TechnionYP5779/team1/wiki/Reviewing-Facebook-API-for-bot-development
 [Data Bases]: https://github.com/TechnionYP5779/team1/wiki/Finding-Data-Bases
+[Google_BOT]:https://github.com/TechnionYP5779/team1/wiki/Google-Asisstant-Bots
