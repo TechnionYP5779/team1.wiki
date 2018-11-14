@@ -7,7 +7,8 @@ Each submission of code should follow the following procedure:
 * Make sure the tests pass after the spartanization
 * git add .
 * Write a commit with a descriptive text, mentioning the corresponding issue.
-* Fix merge issues
+* pit pull - to see if there are any merging issues
+   * Fix merge issues
 * git push
 
 
