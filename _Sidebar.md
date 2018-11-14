@@ -31,4 +31,4 @@
 [Google_BOT]:https://github.com/TechnionYP5779/team1/wiki/Google-Asisstant-Bots
 [Telegram_BOT]:https://github.com/TechnionYP5779/team1/wiki/Telegram-Bot
 [Azure_BOT]:https://github.com/TechnionYP5779/team1/wiki/Azure-Bot
-[
+[PushProcedure]:https://github.com/TechnionYP5779/team1/wiki/Code-Submission-Procedure
