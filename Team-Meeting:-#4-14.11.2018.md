@@ -1,5 +1,8 @@
 > **"It's not the hours you put in your work that counts, it's the work you put in the hours."**
 
+Attendance:
+All the group members are present.
+![](blob:https://web.whatsapp.com/409b1bd0-4525-4ada-ab2d-86bb4c6c4959)
 
 # Working hours distribution week #4:
 | Issue #          | Spent (Minutes) | Still not finished |                                                              |
