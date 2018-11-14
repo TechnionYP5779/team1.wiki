@@ -3,7 +3,8 @@
 # Goals for the next week:
 * Get an approval to our idea for the project
 * Stream some more ideas so we have a choice
-* Agree on a work distribution method 
+* Agree on a work distribution method
+* Search technologies for the project
 
 # Working hours distribution week #5:
 | Issue #          | Spent (Minutes) | Still not finished |                                                              |
