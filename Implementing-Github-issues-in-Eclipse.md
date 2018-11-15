@@ -3,8 +3,8 @@ Make sure you have these installed:
 if not just install them via the marketplace.
 Or drag the 'Install' button in these websites to your eclipse:
 
--https://marketplace.eclipse.org/content/mylyn
--https://marketplace.eclipse.org/content/egit-git-integration-eclipse
+* https://marketplace.eclipse.org/content/mylyn
+* https://marketplace.eclipse.org/content/egit-git-integration-eclipse
 
 Then in Eclipse click File>Import...
 and choose this(under tasks):
