@@ -1,7 +1,8 @@
 # Yearly Project: Team 1 
 * [Home][home] 
 * [Push Procedure][PushProcedure]
-* [Setup Travis CI][travisCI] 
+* [Setup Travis CI][travisCI]
+* [Implementing GitHub issues in Eclipse][githubIssuesEclipse]
 * [Shared Documents][sharedDocs] 
 * Team Meetings & Hours Schedule
   * [Week #3 ; 7.11.2018][meeting_3]
@@ -34,3 +35,4 @@
 [Azure_BOT]:https://github.com/TechnionYP5779/team1/wiki/Azure-Bot
 [PushProcedure]:https://github.com/TechnionYP5779/team1/wiki/Code-Submission-Procedure
 [PlatformComparison]:https://github.com/TechnionYP5779/team1/wiki/Comparison-between-Bot-APIs
+[githubIssuesEclipse]:https://github.com/TechnionYP5779/team1/wiki/Implementing-Github-issues-in-Eclipse
