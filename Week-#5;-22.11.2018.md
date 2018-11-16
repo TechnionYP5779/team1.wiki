@@ -1,4 +1,4 @@
-> **"It's not the hours you put in your work that counts, it's the work you put in the hours."**
+> **"Don't Tell me the sky is the limit, when there are footprints on the moon."**
 
 # Goals for the next week:
 * Get an approval to our idea for the project
