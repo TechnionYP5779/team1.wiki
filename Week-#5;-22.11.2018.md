@@ -1,4 +1,4 @@
-> **"Don't Tell me the sky is the limit, when there are footprints on the moon."**
+> **"Don't tell me the sky is the limit, when there are footprints on the moon."**
 
 # Goals for the next week:
 * Get an approval to our idea for the project
