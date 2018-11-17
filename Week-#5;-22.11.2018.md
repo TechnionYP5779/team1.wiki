@@ -34,6 +34,52 @@
 | 88               | 0               |                    | eliminate all @SuppressWarnings                              |
 | 89               | 0               |                    | Fill This Week Issues' Table                                 |
 | 90               | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-|                  |                 |                    | |
+| 91               | 0               |                    | Change milestone "Sprint 0" to "Sprint-Zero"                       |
+| 92               | 0               |                    | import static org.junit.Assert.*;                  |
+| 93               | 0               |                    | Assert.assertEquals("hello", a[0]);                       |
+| 94               | 0               |                    | Saifun's Progress Tracking                 |
+| 95               | 0               |                    | Expand Unit Test For iterables                           |
+| 96               | 0               |                    | Unit Tests                  |
+| 97               | 0               |                    | Unit Test for CSV Un                  |
+| 98               | 0               |                    | Unit Test for Yes & No                 |
+| 99               | 0               |                    | Unit tests for the.java                 |
+| 100              | 0               |                    | Unit tests for list.java                 |
+| 101              | 0               |                    | Unit tests for Utils.java                 |
+| 102              | 0               |                    | Unit tests for robust.java                 |
+| 103              | 0               |                    | Unit tests for note.java                  |
+| 104              | 0               |                    | Unit tests for Row.java                 |
+| 105              | 0               |                    | Unit Tests for nulling.java                 |
+| 106              | 0               |                    | Unit tests for defaults.java                 |
+| 107              | 0               |                    | Unit Tests for lazy.java                 |
+| 108              | 0               |                    | Unit Tests for PureIterable.java                 |
+| 109              | 0               |                    | Unit Tests for English.java                 |
+| 110              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 111              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 112              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 113              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 114              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 115              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 116              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 117              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 118              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 119              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 120              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 121              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 123              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 124              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 125              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 126              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 127              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 128              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 129              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 130              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 131              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 132              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 133              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 134              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 135              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 136              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 137              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+
 | Total in minutes | 0               | 0                  | |
 | Total in hours   | 0               | 0                  | |
