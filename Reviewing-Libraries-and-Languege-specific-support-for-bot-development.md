@@ -17,8 +17,8 @@ http://chatbot.sohelamin.com/
  
 
 # **Development**
- *Development using Python*: Most of the Python programmed chat bots on this list are using the TensorFlow library. The TensorFlow library is a machine learning library. The TensorFlow library helps design and build neural networks which should allow us to incorporate natural language processing into our bot if need be. on a side note i recommend using one of the bot frameworks libraries instead of working directly with TensorFlow. 
- *Development using JavaScript*: The java script bots i encountered during the research were mostly basic and used the innate pattern matching capabilities of the language. This choice is better when the bot's capabilities are basic and he shouldn't have advanced features such as NLP or ML.
+ * Development using Python: Most of the Python programmed chat bots on this list are using the TensorFlow library. The TensorFlow library is a machine learning library. The TensorFlow library helps design and build neural networks which should allow us to incorporate natural language processing into our bot if need be. on a side note i recommend using one of the bot frameworks libraries instead of working directly with TensorFlow. 
+ * Development using JavaScript: The java script bots i encountered during the research were mostly basic and used the innate pattern matching capabilities of the language. This choice is better when the bot's capabilities are basic and he shouldn't have advanced features such as NLP or ML.
 
 ### Example bot reference:
  * sohelamin's chatbot: https://github.com/sohelamin/chatbot
