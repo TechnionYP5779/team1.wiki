@@ -20,10 +20,10 @@
 | 73               | 0               |                    | Learn more about Azure Bot Service |                              
 | 74               | 0               |                    | Learn more about Telegram Bot API |           
 | 75               | 0               |                    | consolidate function unused into interface forget |          
-| 76               | 0               |                    | Check again that you do not use junit Assert, but only class azzert |
+| 76               | 0               |                    | Check again that you do not use junit ... |
 | 77               | 0               |                    | Document a push procedure in a wiki page |
 | 78               | 0               |                    | Consolidate classes Range and range  |                       
-| 79               | 0               |                    | Reopen all non-trivial issues, and make sure that someone else closes them |                     
+| 79               | 0               |                    | Reopen all non-trivial issues, and make ... |                     
 | 80               | 0               |                    | refactor the code so that it uses box and unbox |                
 | 81               | 0               |                    | Test runs should be with assertions enabled |
 | 82               | 0               |                    | Integrate github issues with eclipse |                                  
@@ -31,8 +31,7 @@
 | 84               | 0               |                    | Test to see if Yarin's Eclipse gets issues |                    
 | 85               | 0               |                    | @SuppressWarnings("boxing") |                             
 | 86               | 0               |                    | @SuppressWarning of "static-method" |   
-| 87               | 0               |                    | Create a cleanup profile for eclipse, and save it with your projecrt
- |
+| 87               | 0               |                    | Create a cleanup profile for eclipse, and... |
 | 88               | 0               |                    | eliminate all @SuppressWarnings|
 | 89               | 0               |                    | Fill This Week Issues' Table|
 | 90               | 0               |                    | Convert azzert.that(X, is(true)) to assert x|
