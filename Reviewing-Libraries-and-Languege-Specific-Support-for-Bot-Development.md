@@ -9,7 +9,7 @@ http://chatbot.sohelamin.com/
 
 # **API**
  Dependent on the the programmer's choice of library (and programming language):
- Example:
+Example:
    * Chatter bot: a Python library which uses machine learning to train chat bots.
 
 # **Messages**
