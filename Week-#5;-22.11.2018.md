@@ -12,6 +12,7 @@
 |------------------|-----------------|--------------------|--------------------------------------------------------------|
 
 | 67               | 0               |                    | Search for relevant bot projects on github |
+
 | 68               | 0               |                    | Create a table of comparison between bot platforms |
 | 69               | 0               |                    | Search for databases for the TechnoBot |                     
 | 70               | 0               |                    | Learn more about FacebookBot API |           
