@@ -53,12 +53,12 @@
 | 107              | 0               |                    | Unit Tests for lazy.java                 |
 | 108              | 0               |                    | Unit Tests for PureIterable.java                 |
 | 109              | 0               |                    | Unit Tests for English.java                 |
-| 110              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 111              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 112              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 113              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 114              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 115              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 110              | 0               |                    | Unit Tests for TableRenderer.java                  |
+| 111              | 0               |                    | Unit Tests to __.java                 |
+| 112              | 0               |                    | Unit Tests to has.java                 |
+| 113              | 0               |                    | Unit Test for Str.java                 |
+| 114              | 0               |                    | Unit Test for empty.java                 |
+| 115              | 0               |                    | Unit Test for safe.java                 |
 | 116              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
 | 117              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
 | 118              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
