@@ -8,8 +8,9 @@ http://chatbot.sohelamin.com/
    * moondroid's ChatBot: written in Java ,can be interavted with using a dedicated app.
 
 # **API**
- Dependent on the the programmer's choice of library (and programming language):
-Example:
+ Dependent on the the programmer's choice of library (and programming language).
+ 
+ Example:
    * Chatter bot: a Python library which uses machine learning to train chat bots.
 
 # **Messages**
