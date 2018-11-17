@@ -52,34 +52,34 @@
 | 106              | 0               |                    | Unit tests for defaults.java                 |
 | 107              | 0               |                    | Unit Tests for lazy.java                 |
 | 108              | 0               |                    | Unit Tests for PureIterable.java                 |
-| 109              | 0               |                    | Unit Tests for English.java                 |
-| 110              | 0               |                    | Unit Tests for TableRenderer.java                  |
-| 111              | 0               |                    | Unit Tests to __.java                 |
-| 112              | 0               |                    | Unit Tests to has.java                 |
-| 113              | 0               |                    | Unit Test for Str.java                 |
-| 114              | 0               |                    | Unit Test for empty.java                 |
-| 115              | 0               |                    | Unit Test for safe.java                 |
-| 116              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 117              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 118              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 119              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 120              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 121              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 123              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 124              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 125              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 126              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 127              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 128              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 129              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 130              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 131              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 132              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 133              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 134              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 135              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 136              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
-| 137              | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
+| 109              | 0               |                    | Unit Tests for tide.java                 |
+| 110              | 0               |                    | Unit Tests for English.java                 |
+| 111              | 0               |                    | Unit Tests for TableRenderer.java                  |
+| 112              | 0               |                    | Unit Tests to __.java                 |
+| 113              | 0               |                    | Unit Tests to has.java                 |
+| 114              | 0               |                    | Unit Test for Str.java                 |
+| 115              | 0               |                    | Unit Test for empty.java                 |
+| 116              | 0               |                    | Unit Test for safe.java                 |
+| 117              | 0               |                    | Unit Tests for Binary.java                 |
+| 118              | 0               |                    | Unit Tests for Truth.java                 |
+| 119              | 0               |                    | Unit Tests for fault.java                 |
+| 120              | 0               |                    | Unit Tests for LongestCommonSubsequence.java                  |
+| 121              | 0               |                    | Unit Tests for Binary.java                 |
+| 122              | 0               |                    | Unit Tests for Accumulator.java                 |
+| 123              | 0               |                    | Unit Tests Outer.java                 |
+| 124              | 0               |                    | Unit Tests Recursive.java                 |
+| 125              | 0               |                    | Unit Test for string.java                 |
+| 126              | 0               |                    | Unit test for out.java                 |
+| 127              | 0               |                    | Unit test for Table.java                  |
+| 128              | 0               |                    | Yoav's Personal Progress                 |
+| 129              | 0               |                    | add some more descriptive stuff in your readme.md file                 |
+| 130              | 0               |                    | use fluent style of assertions                 |
+| 131              | 0               |                    | Itamar's Personal Progress                 |
+| 132              | 0               |                    | Shai's Personal Progress                 |
+| 133              | 0               |                    | Unit Tests to Proposition.java                  |
+| 134              | 0               |                    | Unit test for FileUtils.java                  |
+| 135              | 0               |                    | Matan's Personal Progress                 |
+
 
 | Total in minutes | 0               | 0                  | |
 | Total in hours   | 0               | 0                  | |
