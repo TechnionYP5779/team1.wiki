@@ -79,5 +79,5 @@
 | 133              | 0               |                    | Unit Tests to Proposition.java                  |
 | 134              | 0               |                    | Unit test for FileUtils.java                  |
 | 135              | 0               |                    | Matan's Personal Progress                 |
-| Total in minutes | 0               | 0                  |                    |
-| Total in hours   | 0               | 0                  |                      |
+| Total in minutes | 641               | 0                  |                    |
+| Total in hours   | 10.6833               | 0                  |                      |
