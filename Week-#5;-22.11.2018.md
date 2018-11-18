@@ -12,17 +12,17 @@
 |------------------|-----------------|--------------------|--------------------------------------------------------------|
 | 67               | 0               |                    | Search for relevant bot projects on github                   |
 | 68               | 0               |                    | Create a table of comparison between bot platforms           |
-| 69               | 0               |                    | Search for databases for the TechnoBot                       |                     
+| 69               | 90               |                    | Search for databases for the TechnoBot                       |                     
 | 70               | 90               |                    | Learn more about FacebookBot API                             |           
 | 71               | 0               |                    | Learn more about GoogleAssistants API                        |         
 | 72               | 0               |                    | Learn more about bots implemented over specific language     |            
 | 73               | 0               |                    | Learn more about Azure Bot Service                           |                              
 | 74               | 0               |                    | Learn more about Telegram Bot API                            |           
-| 75               | 0               |                    | consolidate function unused into interface forget            |          
+| 75               | 30               |                    | consolidate function unused into interface forget            |          
 | 76               | 0               |                    | Check again that you do not use junit ...                    |
 | 77               | 0               |                    | Document a push procedure in a wiki page                     |
 | 78               | 0               |                    | Consolidate classes Range and range                          |                       
-| 79               | 0               |                    | Reopen all non-trivial issues, and make ...                  |                     
+| 79               | 20               |                    | Reopen all non-trivial issues, and make ...                  |                     
 | 80               | 120               |                    | refactor the code so that it uses box and unbox              |                
 | 81               | 0               |                    | Test runs should be with assertions enabled                  |
 | 82               | 0               |                    | Integrate github issues with eclipse                         |                                  
@@ -31,7 +31,7 @@
 | 85               | 0               |                    | @SuppressWarnings("boxing")                                  |                             
 | 86               | 15               |                    | @SuppressWarning of "static-method"                          |   
 | 87               | 0               |                    | Create a cleanup profile for eclipse, and...                 |
-| 88               | 0               |                    | eliminate all @SuppressWarnings                              |
+| 88               | 720               |                    | eliminate all @SuppressWarnings                              |
 | 89               | 0               |                    | Fill This Week Issues' Table                                 |
 | 90               | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
 | 91               | 1               |                    | Change milestone "Sprint 0" to "Sprint-Zero"                       |
@@ -55,8 +55,8 @@
 | 109              | 0               |                    | Unit Tests for tide.java                 |
 | 110              | 0               |                    | Unit Tests for English.java                 |
 | 111              | 0               |                    | Unit Tests for TableRenderer.java                  |
-| 112              | 0               |                    | Unit Tests to __.java                 |
-| 113              | 0               |                    | Unit Tests to has.java                 |
+| 112              | 30               |                    | Unit Tests to __.java                 |
+| 113              | 30               |                    | Unit Tests to has.java                 |
 | 114              | 0               |                    | Unit Test for Str.java                 |
 | 115              | 20               |                    | Unit Test for empty.java                 |
 | 116              | 0               |                    | Unit Test for safe.java                 |
@@ -64,20 +64,19 @@
 | 118              | 0               |                    | Unit Tests for Truth.java                 |
 | 119              | 0               |                    | Unit Tests for fault.java                 |
 | 120              | 30              |                    | Unit Tests for LongestCommonSubsequence.java                  |
-| 121              | 0               |                    | Unit Tests for Binary.java                 |
-| 122              | 0               |                    | Unit Tests for Accumulator.java                 |
+| 122              | 30              |                    | Unit Tests for Accumulator.java                 |
 | 123              | 0               |                    | Unit Tests Outer.java                 |
 | 124              | 0               |                    | Unit Tests Recursive.java                 |
 | 125              | 180               |                    | Unit Test for string.java                 |
 | 126              | 0               |                    | Unit test for out.java                 |
 | 127              | 0               |                    | Unit test for Table.java                  |
-| 128              | 0               |                    | Yoav's Personal Progress                 |
+| 128              | 30               |                    | Yoav's Personal Progress                 |
 | 129              | 0               |                    | add some more descriptive stuff in your readme.md file                 |
 | 130              | Shai: 45, Yoav: 90               |                    | use fluent style of assertions                 |
 | 131              | 0               |                    | Itamar's Personal Progress                 |
 | 132              | 20               |                    | Shai's Personal Progress                 |
-| 133              | 0               |                    | Unit Tests to Proposition.java                  |
+| 133              | 30               |                    | Unit Tests to Proposition.java                  |
 | 134              | 0               |                    | Unit test for FileUtils.java                  |
 | 135              | 0               |                    | Matan's Personal Progress                 |
-| Total in minutes | 641               | 0                  |                    |
-| Total in hours   | 10.6833               | 0                  |                      |
+| Total in minutes | 1651               | 0                  |                    |
+| Total in hours   | 27.516               | 0                  |                      |
