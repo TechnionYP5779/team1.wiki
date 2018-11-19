@@ -7,6 +7,7 @@ The code conventions are all-encompassing. Meaning, both tests, and code must ad
 * **No Warnings** - Code must have no explicit warnings
 
 * **Boxing** - using functions such as _Integer.valueOf(1)_ or _Integer.intValue()_ are forbidden. Instead, use the classes _box_ & _unbox_ the project provides whenever possible. Special cases are functionalities that _box_ cannot provide such as casting a string to an Integer. In this case, please see other useful utility classes we offer, such as _string_.
+Also, if possible use _box.it(.)_ or use static import in order to write _box(.)_ since it is cleaner.
 
 * **Assertions** - The class _azzert_ must be used whenever possible. The _assert_ keyword may only be used when asserting the value of a boolean expression. Also, it is preferable to use the fluent API offered by _azzert_. e.g.:
 _azzert.that(L.length(), is(4))_ rather than _assert L.length() == 4_ and certainly rather than _assert.assertEquals(L.length(), 4)_ which is considered **forbidden**.
