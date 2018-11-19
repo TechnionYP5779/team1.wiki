@@ -35,7 +35,7 @@
 | 89               | 0               |                    | Fill This Week Issues' Table                                 |
 | 90               | 0               |                    | Convert azzert.that(X, is(true)) to assert x                 |
 | 91               | 1               |                    | Change milestone "Sprint 0" to "Sprint-Zero"                       |
-| 92               | 0               |                    | import static org.junit.Assert.*;                  |
+| 92               | 3               |                    | import static org.junit.Assert.*;                  |
 | 93               | 5               |                    | Assert.assertEquals("hello", a[0]);                       |
 | 94               | 0               |                    | Saifun's Progress Tracking                 |
 | 95               | 0               |                    | Expand Unit Test For iterables                           |
@@ -59,7 +59,7 @@
 | 113              | 30               |                    | Unit Tests to has.java                 |
 | 114              | 0               |                    | Unit Test for Str.java                 |
 | 115              | 20               |                    | Unit Test for empty.java                 |
-| 116              | 0               |                    | Unit Test for safe.java                 |
+| 116              | 15               |                    | Unit Test for safe.java                 |
 | 117              | 0               |                    | Unit Tests for Binary.java                 |
 | 118              | 0               |                    | Unit Tests for Truth.java                 |
 | 119              | 0               |                    | Unit Tests for fault.java                 |
@@ -68,15 +68,15 @@
 | 123              | 0               |                    | Unit Tests Outer.java                 |
 | 124              | 0               |                    | Unit Tests Recursive.java                 |
 | 125              | 180               |                    | Unit Test for string.java                 |
-| 126              | 0               |                    | Unit test for out.java                 |
+| 126              | 40               |                    | Unit test for out.java                 |
 | 127              | 0               |                    | Unit test for Table.java                  |
 | 128              | 30               |                    | Yoav's Personal Progress                 |
 | 129              | 0               |                    | add some more descriptive stuff in your readme.md file                 |
 | 130              | Shai: 45, Yoav: 90               |                    | use fluent style of assertions                 |
-| 131              | 0               |                    | Itamar's Personal Progress                 |
+| 131              | 15               |                    | Itamar's Personal Progress                 |
 | 132              | 20               |                    | Shai's Personal Progress                 |
 | 133              | 30               |                    | Unit Tests to Proposition.java                  |
-| 134              | 0               |                    | Unit test for FileUtils.java                  |
+| 134              | 30               |                    | Unit test for FileUtils.java                  |
 | 135              | 0               |                    | Matan's Personal Progress                 |
 | Total in minutes | 1651               | 0                  |                    |
 | Total in hours   | 27.516               | 0                  |                      |
