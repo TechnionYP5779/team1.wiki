@@ -1,5 +1,6 @@
 # Yearly Project: Team 1 
 * [Home][home] 
+* [Rules and Guidelines][Rules_Guidelines]
 * [Push Procedure][PushProcedure]
 * [Setup Travis CI][travisCI]
 * [Implementing GitHub issues in Eclipse][githubIssuesEclipse]
@@ -36,3 +37,4 @@
 [PushProcedure]:https://github.com/TechnionYP5779/team1/wiki/Code-Submission-Procedure
 [PlatformComparison]:https://github.com/TechnionYP5779/team1/wiki/Comparison-between-Bot-APIs
 [githubIssuesEclipse]:https://github.com/TechnionYP5779/team1/wiki/Implementing-Github-issues-in-Eclipse
+[Rules_Guidelines]:https://github.com/TechnionYP5779/team1/wiki/Project-Rules-and-Guidelines
