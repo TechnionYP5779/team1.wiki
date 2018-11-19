@@ -6,6 +6,8 @@ Or drag the 'Install' button in these websites to your eclipse:
 * https://marketplace.eclipse.org/content/mylyn
 * https://marketplace.eclipse.org/content/egit-git-integration-eclipse
 
+Then click Help>Install New Software...
+
 Then in Eclipse click File>Import...
 and choose this(under tasks):
 ![image](https://user-images.githubusercontent.com/32907017/48487121-f106f880-e825-11e8-9f8b-372f1f3b38ac.png)
