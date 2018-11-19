@@ -6,7 +6,9 @@ Or drag the 'Install' button in these websites to your eclipse:
 * https://marketplace.eclipse.org/content/mylyn
 * https://marketplace.eclipse.org/content/egit-git-integration-eclipse
 
-Then click Help>Install New Software...
+Then click Help>Install New Software... in Eclipse
+In the Work with: drop-down choose: 2018-09
+Then open Collaboration, choose GitHub integration and install it. 
 
 Then in Eclipse click File>Import...
 and choose this(under tasks):
