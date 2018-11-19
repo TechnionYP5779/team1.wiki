@@ -14,7 +14,7 @@
 | 68               | 0               |                    | Create a table of comparison between bot platforms           |
 | 69               | 90               |                    | Search for databases for the TechnoBot                       |                     
 | 70               | 90               |                    | Learn more about FacebookBot API                             |           
-| 71               | 0               |                    | Learn more about GoogleAssistants API                        |         
+| 71               | 90               |                    | Learn more about GoogleAssistants API                        |         
 | 72               | 0               |                    | Learn more about bots implemented over specific language     |            
 | 73               | 0               |                    | Learn more about Azure Bot Service                           |                              
 | 74               | 0               |                    | Learn more about Telegram Bot API                            |           
@@ -24,9 +24,9 @@
 | 78               | 0               |                    | Consolidate classes Range and range                          |                       
 | 79               | 20               |                    | Reopen all non-trivial issues, and make ...                  |                     
 | 80               | 120               |                    | refactor the code so that it uses box and unbox              |                
-| 81               | 0               |                    | Test runs should be with assertions enabled                  |
+| 81               | 20              |                    | Test runs should be with assertions enabled                  |
 | 82               | 0               |                    | Integrate github issues with eclipse                         |                                  
-| 83               | 0               |                    | connect your project to SonarQube                            |                                        
+| 83               | 30              |                    | connect your project to SonarQube                            |                                        
 | 84               | 0               |                    | Test to see if Yarin's Eclipse gets issues                   |                    
 | 85               | 0               |                    | @SuppressWarnings("boxing")                                  |                             
 | 86               | 15               |                    | @SuppressWarning of "static-method"                          |   
@@ -38,10 +38,10 @@
 | 92               | 3               |                    | import static org.junit.Assert.*;                  |
 | 93               | 5               |                    | Assert.assertEquals("hello", a[0]);                       |
 | 94               | 0               |                    | Saifun's Progress Tracking                 |
-| 95               | 0               |                    | Expand Unit Test For iterables                           |
-| 96               | 0               |                    | Unit Tests                  |
-| 97               | 0               |                    | Unit Test for CSV Un                  |
-| 98               | 0               |                    | Unit Test for Yes & No                 |
+| 95               | 60               |                    | Expand Unit Test For iterables                           |
+| 96               | 60               |                    | Unit Tests                  |
+| 97               | 240              |                    | Unit Test for CSV                   |
+| 98               | 20               |                    | Unit Test for Yes & No                 |
 | 99               | 0               |                    | Unit tests for the.java                 |
 | 100              | 0               |                    | Unit tests for list.java                 |
 | 101              | 0               |                    | Unit tests for Utils.java                 |
@@ -57,26 +57,27 @@
 | 111              | 0               |                    | Unit Tests for TableRenderer.java                  |
 | 112              | 30               |                    | Unit Tests to __.java                 |
 | 113              | 30               |                    | Unit Tests to has.java                 |
-| 114              | 0               |                    | Unit Test for Str.java                 |
+| 114              | 20               |                    | Unit Test for Str.java                 |
 | 115              | 20               |                    | Unit Test for empty.java                 |
-| 116              | 15               |                    | Unit Test for safe.java                 |
+| 116              | 15              |                    | Unit Test for safe.java                 |
 | 117              | 0               |                    | Unit Tests for Binary.java                 |
 | 118              | 0               |                    | Unit Tests for Truth.java                 |
 | 119              | 0               |                    | Unit Tests for fault.java                 |
 | 120              | 30              |                    | Unit Tests for LongestCommonSubsequence.java                  |
-| 122              | 30              |                    | Unit Tests for Accumulator.java                 |
-| 123              | 0               |                    | Unit Tests Outer.java                 |
-| 124              | 0               |                    | Unit Tests Recursive.java                 |
-| 125              | 180               |                    | Unit Test for string.java                 |
+| 122              | 30               |                    | Unit Tests for Accumulator.java                 |
+| 123              | 80               |                    | Unit Tests Outer.java                 |
+| 124              | 0                |                    | Unit Tests Recursive.java                 |
+| 125              | 180              |                    | Unit Test for string.java                 |
 | 126              | 40               |                    | Unit test for out.java                 |
-| 127              | 0               |                    | Unit test for Table.java                  |
+| 127              | 0                |                    | Unit test for Table.java                  |
 | 128              | 30               |                    | Yoav's Personal Progress                 |
-| 129              | 0               |                    | add some more descriptive stuff in your readme.md file                 |
-| 130              | Shai: 45, Yoav: 90               |                    | use fluent style of assertions                 |
+| 129              | 0                |                    | add some more descriptive stuff in your readme.md file                 |
+| 130              | Shai: 45, Yoav: 90 , Ofir: 20         |                    | use fluent style of assertions                 |
 | 131              | 15               |                    | Itamar's Personal Progress                 |
 | 132              | 20               |                    | Shai's Personal Progress                 |
 | 133              | 30               |                    | Unit Tests to Proposition.java                  |
 | 134              | 30               |                    | Unit test for FileUtils.java                  |
 | 135              | 0               |                    | Matan's Personal Progress                 |
-| Total in minutes | 1651               | 0                  |                    |
-| Total in hours   | 27.516               | 0                  |                      |
+| 139              | 20               |                    | Ofir's Personal Progress                 |
+| Total in minutes | 2434             | 0                  |                    |
+| Total in hours   | 40.5              | 0                  |                      |
