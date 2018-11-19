@@ -63,7 +63,7 @@
 | 117              | 0                |                    | Unit Tests for Binary.java                                |
 | 118              | 0                |                    | Unit Tests for Truth.java                                 |
 | 119              | 0                |                    | Unit Tests for fault.java                                 |
-| 120              | 30               |                    | Unit Tests for LongestCommonSubsequence.java                  |
+| 120              | 30               |                    | Unit Tests for LongestCommonSubsequence.java              |    | 121              |                  |                    | Unit Tests for Binary.java                                |
 | 122              | 30               |                    | Unit Tests for Accumulator.java                           |
 | 123              | 80               |                    | Unit Tests Outer.java                                     |
 | 124              | 0                |                    | Unit Tests Recursive.java                                 |
@@ -71,16 +71,20 @@
 | 126              | 40               |                    | Unit test for out.java                                    |
 | 127              | 0                |                    | Unit test for Table.java                                  |
 | 128              | 30               |                    | Yoav's Personal Progress                                  |
-| 129              | 0                |                    | add some more descriptive stuff in your readme.md file                 |
-| 130              | Shai: 45, Yoav: 90 , Ofir: 20         |                    | use fluent style of assertions        |
-| 131              | 15              |                    | Itamar's Personal Progress                                  |
-| 132              | 20              |                    | Shai's Personal Progress                                    |
-| 133              | 30              |                    | Unit Tests to Proposition.java                              |
-| 134              | 30              |                    | Unit test for FileUtils.java                                |
-| 135              | 0               |                    | Matan's Personal Progress                                   |
-| 136              | 0               |                    | Yarin's Personal Progress                                   |
-| 137              | 0               |                    | instead of assertEquals(a, b) use azzert.that(a, is(b))     |
-| 138              | 0               |                    | Document and upload new code conventions to wiki            |
-| 139              | 20              |                    | Ofir's Personal Progress                                    |
-| Total in minutes | 2434            | 0                  |                                                             |
-| Total in hours   | 40.5            | 0                  |                                                             |
+| 129              | 0                |                    | add some more descriptive stuff in your readme.md file    |
+| 130              | Shai: 45, Yoav: 90 , Ofir: 20         |                    | use fluent style of assertions       |
+| 131              | 15              |                    | Itamar's Personal Progress                                 |
+| 132              | 20              |                    | Shai's Personal Progress                                   |
+| 133              | 30              |                    | Unit Tests to Proposition.java                             |
+| 134              | 30              |                    | Unit test for FileUtils.java                               |
+| 135              | 0               |                    | Matan's Personal Progress                                  |
+| 136              | 0               |                    | Yarin's Personal Progress                                  |
+| 137              | 0               |                    | instead of assertEquals(a, b) use azzert.that(a, is(b))    |
+| 138              | 0               |                    | Document and upload new code conventions to wiki           |
+| 139              | 20              |                    | Ofir's Personal Progress                                   |
+| 139              | 20              |                    | Ofir's Personal Progress                                   |
+| 139              | 20              |                    | Ofir's Personal Progress                                   |
+| 139              | 20              |                    | Ofir's Personal Progress                                   |
+| 139              | 20              |                    | Ofir's Personal Progress                                   |
+| Total in minutes | 2434            | 0                  |                                                            |
+| Total in hours   | 40.5            | 0                  |                                                            |
