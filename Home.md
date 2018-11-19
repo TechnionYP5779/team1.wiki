@@ -20,7 +20,7 @@ Hello Team members. Here we will update the schedule for this semester.
 * Week 3:
 * Week 4:
 * Week 5:
-* Week 6: Saifun's week off - The week before the midterm in computation (changeable, as the final week will be determined)
+* Week 6: Saifun's week off
 * Week 7:
 * Week 8: Itamar is taking a week off.
 * Week 9:
