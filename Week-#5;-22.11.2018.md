@@ -93,6 +93,6 @@
 | 148              | 60 and counting |                    | Integrate CodeCov                                          |
 | 149              |                 |                    | Document class the                                         |
 | 150              |                 |                    | Polish your code: Utils.cantBeNull(x) -> cantBeNull(x)     |
-| 151              |                 |                    | make sure that nulling and forget are in fluent.ly         |
-| Total in minutes | 3444            | 0                  |                                                            |
-| Total in hours   | 57.4            | 0                  |                                                            |
+| 151              |  2              |                    | make sure that nulling and forget are in fluent.ly         |
+| Total in minutes | 3446            | 0                  |                                                            |
+| Total in hours   | 57.43           | 0                  |                                                            |
