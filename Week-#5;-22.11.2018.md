@@ -37,7 +37,7 @@
 | 91               | 1               |                    | Change milestone "Sprint 0" to "Sprint-Zero"               |
 | 92               | 3               |                    | import static org.junit.Assert.*;                          |
 | 93               | 5               |                    | Assert.assertEquals("hello", a[0]);                        |
-| 94               |                |                    | Saifun's Progress Tracking                                 |
+| 94               | 30               |                    | Saifun's Progress Tracking                                 |
 | 95               | 60               |                    | Expand Unit Test For iterables                            |
 | 96               | 60               |                    | Unit Tests                                                |
 | 97               | 240              |                    | Unit Test for CSV                                         |
@@ -45,8 +45,8 @@
 | 99               | 90                |                    | Unit tests for the.java                                   |
 | 100              | 60                |                    | Unit tests for list.java                                  |
 | 101              | 150                |                    | Unit tests for Utils.java                                 |
-| 102              |                 |                    | Unit tests for robust.java                                |
-| 103              |                 |                    | Unit tests for note.java                                  |
+| 102              | 180                |                    | Unit tests for robust.java                                |
+| 103              |                 |                    | Unit tests for all.java                                  |
 | 104              |                 |                    | Unit tests for Row.java                                   |
 | 105              | 15               |                    | Unit Tests for nulling.java                               |
 | 106              | 10               |                    | Unit tests for defaults.java                              |
@@ -71,8 +71,8 @@
 | 126              | 40               |                    | Unit test for out.java                                    |
 | 127              |                 |                    | Unit test for Table.java                                  |
 | 128              | 30               |                    | Yoav's Personal Progress                                  |
-| 129              |                 |                    | add some more descriptive stuff in your readme.md file    |
-| 130              | Shai: 45, Yoav: 90 , Ofir: 20         |                    | use fluent style of assertions       |
+| 129              | 30                |                    | add some more descriptive stuff in your readme.md file    |
+| 130              | Shai: 45, Yoav: 90 , Ofir: 20, saifun: 20   |                    | use fluent style of assertions       |
 | 131              | 15              |                    | Itamar's Personal Progress                                 |
 | 132              | 20              |                    | Shai's Personal Progress                                   |
 | 133              | 30              |                    | Unit Tests to Proposition.java                             |
@@ -87,12 +87,12 @@
 | 142              |                 |                    | test class should be named XTest                           |
 | 143              |                 |                    | factor out @SuppressWarnings("unused")                     |
 | 144              |                 |                    | Handle lgtm errors\warnings\offers                         |
-| 145              |                 |                    | Document class robust                                      |
+| 145              | 60              |                    | Document class robust                                      |
 | 146              |                 |                    | Document Class list                                        |
 | 147              |                 |                    | Document class Pair                                        |
-| 148              |                 |                    | Integrate CodeCov                                          |
+| 148              | 60 and counting |                    | Integrate CodeCov                                          |
 | 149              |                 |                    | Document class the                                         |
 | 150              |                 |                    | Polish your code: Utils.cantBeNull(x) -> cantBeNull(x)     |
 | 151              |                 |                    | make sure that nulling and forget are in fluent.ly         |
-| Total in minutes | 3064            | 0                  |                                                            |
-| Total in hours   | 51.1            | 0                  |                                                            |
+| Total in minutes | 3414            | 0                  |                                                            |
+| Total in hours   | 56.9            | 0                  |                                                            |
