@@ -46,7 +46,7 @@
 | 100              | 60                |                    | Unit tests for list.java                                  |
 | 101              | 150                |                    | Unit tests for Utils.java                                 |
 | 102              | 180                |                    | Unit tests for robust.java                                |
-| 103              |                 |                    | Unit tests for all.java                                  |
+| 103              | 30                |                    | Unit tests for all.java                                  |
 | 104              |                 |                    | Unit tests for Row.java                                   |
 | 105              | 15               |                    | Unit Tests for nulling.java                               |
 | 106              | 10               |                    | Unit tests for defaults.java                              |
@@ -94,5 +94,5 @@
 | 149              |                 |                    | Document class the                                         |
 | 150              |                 |                    | Polish your code: Utils.cantBeNull(x) -> cantBeNull(x)     |
 | 151              |                 |                    | make sure that nulling and forget are in fluent.ly         |
-| Total in minutes | 3414            | 0                  |                                                            |
-| Total in hours   | 56.9            | 0                  |                                                            |
+| Total in minutes | 3444            | 0                  |                                                            |
+| Total in hours   | 57.4            | 0                  |                                                            |
