@@ -10,18 +10,18 @@
 # Working hours distribution week #5:
 | Issue #          | Spent (Minutes) | Still not finished |                                                            |
 |------------------|-----------------|--------------------|------------------------------------------------------------|
-| 67               | 0               |                    | Search for relevant bot projects on github                 |
+| 67               | 120               |                    | Search for relevant bot projects on github                 |
 | 68               | 0               |                    | Create a table of comparison between bot platforms         |
 | 69               | 90               |                    | Search for databases for the TechnoBot                    |                   
 | 70               | 90               |                    | Learn more about FacebookBot API                          |           
 | 71               | 90               |                    | Learn more about GoogleAssistants API                     |         
 | 72               | 0               |                    | Learn more about bots implemented over specific language   |            
 | 73               | 0               |                    | Learn more about Azure Bot Service                         |                              
-| 74               | 0               |                    | Learn more about Telegram Bot API                          |           
+| 74               | 30               |                    | Learn more about Telegram Bot API                          |           
 | 75               | 30               |                    | consolidate function unused into interface forget         |          
 | 76               | 0               |                    | Check again that you do not use junit ...                  |
 | 77               | 0               |                    | Document a push procedure in a wiki page                   |
-| 78               | 0               |                    | Consolidate classes Range and range                        |                       
+| 78               | 30               |                    | Consolidate classes Range and range                        |                       
 | 79               | 20               |                    | Reopen all non-trivial issues, and make ...               |                     
 | 80               | 120               |                    | refactor the code so that it uses box and unbox          |                
 | 81               | 20              |                    | Test runs should be with assertions enabled                |
@@ -32,8 +32,8 @@
 | 86               | 15               |                    | @SuppressWarning of "static-method"                       |   
 | 87               | 0               |                    | Create a cleanup profile for eclipse, and...               |
 | 88               | 720               |                    | eliminate all @SuppressWarnings                          |
-| 89               | 0               |                    | Fill This Week Issues' Table                               |
-| 90               | 0               |                    | Convert azzert.that(X, is(true)) to assert x               |
+| 89               | 30               |                    | Fill This Week Issues' Table                               |
+| 90               | 30               |                    | Convert azzert.that(X, is(true)) to assert x               |
 | 91               | 1               |                    | Change milestone "Sprint 0" to "Sprint-Zero"               |
 | 92               | 3               |                    | import static org.junit.Assert.*;                          |
 | 93               | 5               |                    | Assert.assertEquals("hello", a[0]);                        |
@@ -42,9 +42,9 @@
 | 96               | 60               |                    | Unit Tests                                                |
 | 97               | 240              |                    | Unit Test for CSV                                         |
 | 98               | 20               |                    | Unit Test for Yes & No                                    |
-| 99               | 0                |                    | Unit tests for the.java                                   |
-| 100              | 0                |                    | Unit tests for list.java                                  |
-| 101              | 0                |                    | Unit tests for Utils.java                                 |
+| 99               | 90                |                    | Unit tests for the.java                                   |
+| 100              | 60                |                    | Unit tests for list.java                                  |
+| 101              | 150                |                    | Unit tests for Utils.java                                 |
 | 102              | 0                |                    | Unit tests for robust.java                                |
 | 103              | 0                |                    | Unit tests for note.java                                  |
 | 104              | 0                |                    | Unit tests for Row.java                                   |
@@ -60,9 +60,9 @@
 | 114              | 20               |                    | Unit Test for Str.java                                    |
 | 115              | 20               |                    | Unit Test for empty.java                                  |
 | 116              | 15               |                    | Unit Test for safe.java                                   |
-| 117              | 0                |                    | Unit Tests for Binary.java                                |
+| 117              | 50                |                    | Unit Tests for Binary.java                                |
 | 118              | 0                |                    | Unit Tests for Truth.java                                 |
-| 119              | 0                |                    | Unit Tests for fault.java                                 |
+| 119              | 40                |                    | Unit Tests for fault.java                                 |
 | 120              | 30               |                    | Unit Tests for LongestCommonSubsequence.java              |    | 121              |                  |                    | Unit Tests for Binary.java                                |
 | 122              | 30               |                    | Unit Tests for Accumulator.java                           |
 | 123              | 80               |                    | Unit Tests Outer.java                                     |
@@ -77,7 +77,7 @@
 | 132              | 20              |                    | Shai's Personal Progress                                   |
 | 133              | 30              |                    | Unit Tests to Proposition.java                             |
 | 134              | 30              |                    | Unit test for FileUtils.java                               |
-| 135              | 0               |                    | Matan's Personal Progress                                  |
+| 135              | 40               |                    | Matan's Personal Progress                                  |
 | 136              | 0               |                    | Yarin's Personal Progress                                  |
 | 137              | 0               |                    | instead of assertEquals(a, b) use azzert.that(a, is(b))    |
 | 138              | 0               |                    | Document and upload new code conventions to wiki           |
@@ -94,5 +94,5 @@
 | 149              |                 |                    | Document class the                                         |
 | 150              |                 |                    | Polish your code: Utils.cantBeNull(x) -> cantBeNull(x)     |
 | 151              |                 |                    | make sure that nulling and forget are in fluent.ly         |
-| Total in minutes | 2434            | 0                  |                                                            |
-| Total in hours   | 40.5            | 0                  |                                                            |
+| Total in minutes | 3064            | 0                  |                                                            |
+| Total in hours   | 51.1            | 0                  |                                                            |
