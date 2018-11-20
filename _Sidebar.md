@@ -4,6 +4,7 @@
 * [Push Procedure][PushProcedure]
 * [Setup Travis CI][travisCI]
 * [Implementing GitHub issues in Eclipse][githubIssuesEclipse]
+* [Importing Cleanup Profile][cleanupProfile]
 * [Shared Documents][sharedDocs] 
 * Team Meetings & Hours Schedule
   * [Week #3 ; 7.11.2018][meeting_3]
@@ -38,3 +39,4 @@
 [PlatformComparison]:https://github.com/TechnionYP5779/team1/wiki/Comparison-between-Bot-APIs
 [githubIssuesEclipse]:https://github.com/TechnionYP5779/team1/wiki/Implementing-Github-issues-in-Eclipse
 [Rules_Guidelines]:https://github.com/TechnionYP5779/team1/wiki/Project-Rules-and-Guidelines
+[cleanupProfile]:https://github.com/TechnionYP5779/team1/wiki/Importing-Cleanup-Profile
