@@ -16,7 +16,7 @@
 | 70               | 90               |                    | Learn more about FacebookBot API                          |           
 | 71               | 90               |                    | Learn more about GoogleAssistants API                     |         
 | 72               |                |                    | Learn more about bots implemented over specific language   |            
-| 73               |                |                    | Learn more about Azure Bot Service                         |                              
+| 73               | 60               |                    | Learn more about Azure Bot Service                         |                              
 | 74               | 30               |                    | Learn more about Telegram Bot API                          |           
 | 75               | 30               |                    | consolidate function unused into interface forget         |          
 | 76               |                |                    | Check again that you do not use junit ...                  |
@@ -25,12 +25,12 @@
 | 79               | 20               |                    | Reopen all non-trivial issues, and make ...               |                     
 | 80               | 120               |                    | refactor the code so that it uses box and unbox          |                
 | 81               | 20              |                    | Test runs should be with assertions enabled                |
-| 82               |                |                    | Integrate github issues with eclipse                       |                                  
+| 82               | 120               |                    | Integrate github issues with eclipse                       |                                  
 | 83               | 30              |                    | connect your project to SonarQube                          |                                        
-| 84               |                |                    | Test to see if Yarin's Eclipse gets issues                 |                    
+| 84               | 1               |                    | Test to see if Yarin's Eclipse gets issues                 |                    
 | 85               |                |                    | @SuppressWarnings("boxing")                                |                             
 | 86               | 15               |                    | @SuppressWarning of "static-method"                       |   
-| 87               |                |                    | Create a cleanup profile for eclipse, and...               |
+| 87               | 30               |                    | Create a cleanup profile for eclipse, and...               |
 | 88               | 720               |                    | eliminate all @SuppressWarnings                          |
 | 89               | 30               |                    | Fill This Week Issues' Table                               |
 | 90               | 30               |                    | Convert azzert.that(X, is(true)) to assert x               |
@@ -51,9 +51,9 @@
 | 105              | 15               |                    | Unit Tests for nulling.java                               |
 | 106              | 10               |                    | Unit tests for defaults.java                              |
 | 107              | 20               |                    | Unit Tests for lazy.java                                  |
-| 108              |                 |                    | Unit Tests for PureIterable.java                          |
-| 109              |                 |                    | Unit Tests for tide.java                                  |
-| 110              |                 |                    | Unit Tests for English.java                               |
+| 108              | 15               |                    | Unit Tests for PureIterable.java                          |
+| 109              | 10                |                    | Unit Tests for tide.java                                  |
+| 110              | 180               |                    | Unit Tests for English.java                               |
 | 111              |                 |                    | Unit Tests for TableRenderer.java                         |
 | 112              | 30               |                    | Unit Tests to __.java                                     |
 | 113              | 30               |                    | Unit Tests to has.java                                    |
@@ -61,7 +61,7 @@
 | 115              | 20               |                    | Unit Test for empty.java                                  |
 | 116              | 15               |                    | Unit Test for safe.java                                   |
 | 117              | 50                |                    | Unit Tests for Binary.java                                |
-| 118              |                 |                    | Unit Tests for Truth.java                                 |
+| 118              | 90                |                    | Unit Tests for Truth.java                                 |
 | 119              | 40                |                    | Unit Tests for fault.java                                 |
 | 120              | 30               |                    | Unit Tests for LongestCommonSubsequence.java              |    | 121              |                  |                    | Unit Tests for Binary.java                                |
 | 122              | 30               |                    | Unit Tests for Accumulator.java                           |
@@ -78,7 +78,7 @@
 | 133              | 30              |                    | Unit Tests to Proposition.java                             |
 | 134              | 30              |                    | Unit test for FileUtils.java                               |
 | 135              | 40               |                    | Matan's Personal Progress                                  |
-| 136              |                |                    | Yarin's Personal Progress                                  |
+| 136              | 20               |                    | Yarin's Personal Progress                                  |
 | 137              |                |                    | instead of assertEquals(a, b) use azzert.that(a, is(b))    |
 | 138              |                |                    | Document and upload new code conventions to wiki           |
 | 139              | 20              |                    | Ofir's Personal Progress                                   |
@@ -91,8 +91,8 @@
 | 146              |                 |                    | Document Class list                                        |
 | 147              |                 |                    | Document class Pair                                        |
 | 148              | 60 and counting |                    | Integrate CodeCov                                          |
-| 149              |                 |                    | Document class the                                         |
-| 150              |                 |                    | Polish your code: Utils.cantBeNull(x) -> cantBeNull(x)     |
+| 149              | 60              |                    | Document class the                                         |
+| 150              | 15              |                    | Polish your code: Utils.cantBeNull(x) -> cantBeNull(x)     |
 | 151              |  2              |                    | make sure that nulling and forget are in fluent.ly         |
-| Total in minutes | 3446            | 0                  |                                                            |
-| Total in hours   | 57.43           | 0                  |                                                            |
+| Total in minutes | 4047            | 0                  |                                                            |
+| Total in hours   | 67.45           | 0                  |                                                            |
