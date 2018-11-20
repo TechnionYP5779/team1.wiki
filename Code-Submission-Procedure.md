@@ -4,6 +4,7 @@ Each submission of code should follow the following procedure:
 * Writing some passing **tests** for each non-trivial change
 * **Make sure that there are no warnings, and that all the tests pass**
 * Spartanize the code
+* Cleanup the code (Source > Cleanup... with our cleanup profile)
 * Reformat the code (Ctrl+Shift+f)
 * Make sure the tests pass after the spartanization and the reformatting
 * git add .
