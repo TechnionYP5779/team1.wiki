@@ -82,9 +82,17 @@
 | 137              | 0               |                    | instead of assertEquals(a, b) use azzert.that(a, is(b))    |
 | 138              | 0               |                    | Document and upload new code conventions to wiki           |
 | 139              | 20              |                    | Ofir's Personal Progress                                   |
-| 139              | 20              |                    | Ofir's Personal Progress                                   |
-| 139              | 20              |                    | Ofir's Personal Progress                                   |
-| 139              | 20              |                    | Ofir's Personal Progress                                   |
-| 139              | 20              |                    | Ofir's Personal Progress                                   |
+| 140              |                 |                    | include a link to sonarqube and lgtm in your readme.md     |
+| 141              |                 |                    | polish your code: to box(x);                               |
+| 142              |                 |                    | test class should be named XTest                           |
+| 143              |                 |                    | factor out @SuppressWarnings("unused")                     |
+| 144              |                 |                    | Handle lgtm errors\warnings\offers                         |
+| 145              |                 |                    | Document class robust                                      |
+| 146              |                 |                    | Document Class list                                        |
+| 147              |                 |                    | Document class Pair                                        |
+| 148              |                 |                    | Integrate CodeCov                                          |
+| 149              |                 |                    | Document class the                                         |
+| 150              |                 |                    | Polish your code: Utils.cantBeNull(x) -> cantBeNull(x)     |
+| 151              |                 |                    | make sure that nulling and forget are in fluent.ly         |
 | Total in minutes | 2434            | 0                  |                                                            |
 | Total in hours   | 40.5            | 0                  |                                                            |
