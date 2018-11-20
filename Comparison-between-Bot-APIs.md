@@ -4,6 +4,6 @@
 |                  |                 |  HTTP for texts    | _Facebook_'s approval to operate the bot,           |
 |                  |                 |                    | _Facebook_ developer id,                            |
 |                  |                 |                    | _Facebook_ Page                                     |
-| _Google_         |                 |                    |                                                     |
+| _Google_         | Speech assistant| Google’s Dialogflow|                                                     |
 | _Telegram_       |                 |                    |                                                     |
 | _Azure_          |                 |                    |                                                     | 
