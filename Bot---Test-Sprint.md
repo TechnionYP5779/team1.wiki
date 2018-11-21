@@ -24,6 +24,7 @@ Password will be sent to the relevant members by whatsapp.
 - 9. As a user I would like to get prerequisit of a specific course, and to know for each course which courses demand him as a prerequisite.
 - 10. As a user I would like to get information about the course - Is it open this semester ? num of points ? syllabus ?
 - 11. As a user, I would like the bot to inform me (in an intuitive way) about the academic calendar. For instance, the next vacation 
+- 12. As a user I would like to know if a specific course has video in the Technion video system, and if so if it is in the Panopto or the old video server
 --------------------------------------------------------------
 **one week sprint :**
 - 1. As a user I would like to be able to know which homework assignments are due next.
