@@ -29,3 +29,5 @@ Password will be sent to the relevant members by whatsapp.
 - 2. As a user I would like to be able to know the working hours of the Technion businesses without going to them.
 - 3.  As a user I would like to get prerequisit of a specific course, and to know for each course which courses demand him as a prerequisite.
 - 4. As a user I would like to get information about the course
+--------------------------------------------------------------
+The issues will be spreaded aroung the TechnionBot Project (Between to do - issue has not yet began. In progress -> Issue is now being done and Done -> This feature is complete )
