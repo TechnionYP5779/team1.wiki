@@ -2,7 +2,7 @@ Attendance: 7/7.
 
 Goals:
 1. User stories - What is in the sprint and what is not
-2. Time managment
+2. Work managment
 
 Time management:
 11 hours is the official requirement of the course per user.
