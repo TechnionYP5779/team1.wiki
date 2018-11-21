@@ -3,6 +3,10 @@ In the upcoming week, we will test the bot idea using the Google Assistant with 
 
 Please use the **_"Bot Idea"_** label for issues regarding this quick sprint.
 
+Please make sure any issue getting opened is getting marked with _**Bot Test**_ milestone. After this week we will be working with the sprint 1 milestone.
+
+I've created a develop branch, make sure you work only on it(so that the latest version will appear in master) as described in class.
+
 --------------------------------------------------------------
 **User stories (So far):**
 - 1. As a user I would like to be able to know which homework assignments are due next.
