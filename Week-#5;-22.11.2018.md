@@ -7,6 +7,17 @@
 * Search technologies for the project
 * Finding data bases!
 
+Attendance: 7/7.
+
+Goals:
+1. User stories - What is in the sprint and what is not
+2. Time management
+
+Time management:
+11 hours is the official requirement of the course per user.
+----------------------------------------------------
+User stories & Work division: [here](https://github.com/TechnionYP5779/team1/wiki/Parking-Space-Management-Idea)
+
 # Working hours distribution week #5:
 | Issue #          | Spent (Minutes) | Still not finished |                                                            |
 |------------------|-----------------|--------------------|------------------------------------------------------------|
