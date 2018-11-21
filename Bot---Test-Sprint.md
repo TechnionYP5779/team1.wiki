@@ -1,6 +1,8 @@
 In the upcoming week, we will test the bot idea using the Google Assistant with a one week sprint.
 --------------------------------------------------------------
+
 Please use the **_"Bot Idea"_** label for issues regarding this quick sprint.
+
 --------------------------------------------------------------
 **User stories (So far):**
 - 1. As a user I would like to be able to know which homework assignments are due next.
