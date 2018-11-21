@@ -4,6 +4,8 @@ https://www.dialogflow.
 
 ![](https://user-images.githubusercontent.com/37834992/48470174-61e3eb80-e7f9-11e8-8854-1fed91fb16ea.png)
 
+useful data can also be found on : https://developers.google.com/actions/assistant/responses
+
 In this image, Dialog flow is the second column to the right.
 
 -------------------------------------------
