@@ -20,9 +20,11 @@
         * [Azure Bot][Azure_BOT]
         * [Implementing Bot]
     * [Extracting Information][Data Bases]
+* Sprints
+  * [BotTest]
 
 
-
+[BotTest]: https://github.com/TechnionYP5779/team1/wiki/Bot---Test-Sprint
 [home]: https://github.com/TechnionYP5779/team1/wiki 
 [travisCI]: https://github.com/TechnionYP5779/team1/wiki/Setup-with-Travis-CI 
 [sharedDocs]: https://github.com/TechnionYP5779/team1/wiki/Shared-Documents
