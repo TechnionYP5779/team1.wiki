@@ -10,7 +10,7 @@ In the upcoming week, we will test the bot idea with a one week sprint.
 - 7. As a user I would like to be able to know the working hours of the Technion businesses without going to them.
 - 8. As a user I would like (if possible) to know the amount of points left to finish the degree, or check which courses I have left.
 - 9. As a user I would like to get prerequisit of a specific course, and to know for each course which courses demand him as a prerequisite.
-- 10 As a user I would like to get information about the course - Is it open this semester ? num of points ? syllabus ?
+- 10. As a user I would like to get information about the course - Is it open this semester ? num of points ? syllabus ?
 --------------------------------------------------------------
 **one week sprint :**
 - 1. As a user I would like to be able to know which homework assignments are due next.
