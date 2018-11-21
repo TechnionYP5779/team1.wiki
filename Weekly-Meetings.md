@@ -53,3 +53,7 @@ ServerSide - Itamar and Yarin.
 ** In case the server side finish, they can join other groups .
 
 -----------------------------------------------------
+Tables:
+- Transactions
+- Users
+- Parking Spots
