@@ -94,5 +94,16 @@
 | 149              | 60              |                    | Document class the                                         |
 | 150              | 15              |                    | Polish your code: Utils.cantBeNull(x) -> cantBeNull(x)     |
 | 151              |  2              |                    | make sure that nulling and forget are in fluent.ly         |
+| 152                 |                 |                    | class zero is for snippets such as return zero.forget(x). Make sure this class and other fluent classes like this e.g., de.fault, are in fluent.ly                                                           |
+| 153              |                 |                    | Polish: convert azzert.that(the.max(1, 3, 2), azzert.is(3)) to azzert.that(the.max(1, 3, 2), is(3)) [hint: search for ", azzert.is("                                                           |
+| 154              |                 |                    | Upgrade to Java 11: https://goo.gl/xBf7iR                                                           |
+| 155              |                 |                    | Unit tests to Separator.java                                                           |
+| 156              |                 |                    | Unit tests for zero.java                                                           |
+| 157              |                 |                    | Unit tests to lisp.java                                                           |
+| 158              |                 |                    | Unit tests to de.java & maybe.java & once.java                                                           |
+| 159              |                 |                    | Unit tests to cCamelCase.java                                                           |
+| 160              |                 |                    | Unit tests for BooleanOrReducer.java & NullReduce.java & FirstNotNullReduce.java                                                           |
+| 161              |                 |                    | Unit tests to Statistic.java                                                           |
+|                  |                 |                    |                                                            |
 | Total in minutes | 4047            | 0                  |                                                            |
 | Total in hours   | 67.45           | 0                  |                                                            |
