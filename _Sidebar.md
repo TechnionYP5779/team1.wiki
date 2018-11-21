@@ -11,6 +11,7 @@
   * [Week #4 ; 14.11.2018][meeting_4]
   * [Week #5 ; 22.11.2018][meeting_5]
 * Ideas For the Project
+  * [Parking Management][Parking]
   * [TechnoBot]
     * Technologies
         * [Platform Comparison][PlatformComparison]
@@ -22,7 +23,6 @@
     * [Extracting Information][Data Bases]
 * Sprints
   * [BotTest]
-  * [Parking Management][Parking]
 
 [Parking]: https://github.com/TechnionYP5779/team1/wiki/Parking-Space-Management-Idea
 [BotTest]: https://github.com/TechnionYP5779/team1/wiki/Bot---Test-Sprint
