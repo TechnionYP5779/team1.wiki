@@ -91,15 +91,15 @@ User stories & Work division: [here](https://github.com/TechnionYP5779/team1/wik
 | 135              | 40               |                    | Matan's Personal Progress                                  |
 | 136              | 20               |                    | Yarin's Personal Progress                                  |
 | 137              |                |                    | instead of assertEquals(a, b) use azzert.that(a, is(b))    |
-| 138              |                |                    | Document and upload new code conventions to wiki           |
+| 138              | 60               |                    | Document and upload new code conventions to wiki           |
 | 139              | 20              |                    | Ofir's Personal Progress                                   |
 | 140              |                 |                    | include a link to sonarqube and lgtm in your readme.md     |
-| 141              |                 |                    | polish your code: to box(x);                               |
+| 141              | 15                |                    | polish your code: to box(x);                               |
 | 142              |                 |                    | test class should be named XTest                           |
 | 143              |                 |                    | factor out @SuppressWarnings("unused")                     |
 | 144              |                 |                    | Handle lgtm errors\warnings\offers                         |
 | 145              | 60              |                    | Document class robust                                      |
-| 146              |                 |                    | Document Class list                                        |
+| 146              | 30                |                    | Document Class list                                        |
 | 147              |                 |                    | Document class Pair                                        |
 | 148              | 60 and counting |                    | Integrate CodeCov                                          |
 | 149              | 60              |                    | Document class the                                         |
@@ -108,7 +108,7 @@ User stories & Work division: [here](https://github.com/TechnionYP5779/team1/wik
 | 152                 |                 |                    | class zero is for snippets such as return zero.forget(x). Make sure this class and other fluent classes like this e.g., de.fault, are in fluent.ly                                                           |
 | 153              | 0               |                    | Polish: convert azzert.that(the.max(1, 3, 2), azzert.is(3)) to azzert.that(the.max(1, 3, 2), is(3)) [hint: search for ", azzert.is("                                                           |
 | 154              |                 |                    | Upgrade to Java 11: https://goo.gl/xBf7iR                                                           |
-| 155              |                 |                    | Unit tests to Separator.java                                                           |
+| 155              | 60               |                    | Unit tests to Separator.java                                                           |
 | 156              |                 |                    | Unit tests for zero.java                                                           |
 | 157              | 60               |                    | Unit tests to lisp.java                                                           |
 | 158              |                 |                    | Unit tests to de.java & maybe.java & once.java                                                           |
@@ -116,5 +116,5 @@ User stories & Work division: [here](https://github.com/TechnionYP5779/team1/wik
 | 160              |                 |                    | Unit tests for BooleanOrReducer.java & NullReduce.java & FirstNotNullReduce.java                                                           |
 | 161              |                 |                    | Unit tests to Statistic.java                                                           |
 |                  |                 |                    |                                                            |
-| Total in minutes | 4107            | 0                  |                                                            |
-| Total in hours   | 68.45           | 0                  |                                                            |
+| Total in minutes | 4212            | 0                  |                                                            |
+| Total in hours   | 70.2           | 0                  |                                                            |
