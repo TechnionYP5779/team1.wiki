@@ -46,9 +46,9 @@ Let's classify the issues based on sprints :
 - 11. As a user I would like to update the price of my parking spot
 -----------------------------------------------------
 Team :
-Logic - Shai,  Matan and Ofir.
-UI - Yoav & Saifun (Website)
-ServerSide - Itamar and Yarin.
+-Logic - Shai,  Matan and Ofir.
+-UI - Yoav & Saifun (Website)
+-ServerSide - Itamar and Yarin.
 
 ** In case the server side finish, they can join other groups .
 
