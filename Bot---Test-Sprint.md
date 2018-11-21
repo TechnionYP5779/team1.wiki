@@ -7,6 +7,10 @@ Please make sure any issue getting opened is getting marked with _**Bot Test**_ 
 
 I've created a develop branch, make sure you work only on it(so that the latest version will appear in master) as described in class.
 
+We will use Dialogflow https://dialogflow.com/ as the platform supported by Google. I've created a new gmail to work on this project with:
+mail: technionbot1@gmail.com
+Password will be sent to the relevant members by whatsapp.
+
 --------------------------------------------------------------
 **User stories (So far):**
 - 1. As a user I would like to be able to know which homework assignments are due next.
