@@ -1,12 +1,3 @@
-Attendance: 7/7.
-
-Goals:
-1. User stories - What is in the sprint and what is not
-2. Work managment
-
-Time management:
-11 hours is the official requirement of the course per user.
-----------------------------------------------------
 User stories: 
 - **1. As a user I would like to offer my parking spot to a unlimited/limited time, so that other users will be able to order.**
 - **2. As a user I would like to be able to see a list of my offered parking spots, and edit if needed. ( make sure to notify users whose orders are pending )**
