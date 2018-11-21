@@ -11,3 +11,4 @@ Some of the features we thought about include:
 9. Where my friend are? This feature allows a student to know where in the campus her friends are currently.
 10. Maybe think of adding a feature of helping to plan the degree - in which semester to take which courses, what can a student take instead if he decides to postpone taking a course - optimized with prerequisites and the length of the degree.
 11. Free food live updated - Because why not?
+12. Check if some course has video - If so panopto / old server?
