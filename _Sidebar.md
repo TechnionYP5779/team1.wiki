@@ -23,6 +23,7 @@
   * [Parking Space Management][Parking]
 * Sprints
   * [BotTest]
+  * [ParkingSpot]
 
 [Parking]: https://github.com/TechnionYP5779/team1/wiki/Parking-Space-Management-Idea
 [BotTest]: https://github.com/TechnionYP5779/team1/wiki/Bot---Test-Sprint
@@ -43,3 +44,4 @@
 [githubIssuesEclipse]:https://github.com/TechnionYP5779/team1/wiki/Implementing-Github-issues-in-Eclipse
 [Rules_Guidelines]:https://github.com/TechnionYP5779/team1/wiki/Project-Rules-and-Guidelines
 [cleanupProfile]:https://github.com/TechnionYP5779/team1/wiki/Importing-Cleanup-Profile
+[ParkingSpot]:https://github.com/TechnionYP5779/team1/wiki/Parking-Space-Management-Idea
