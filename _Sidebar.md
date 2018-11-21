@@ -20,7 +20,7 @@
         * [Azure Bot][Azure_BOT]
         * [Implementing Bot]
     * [Extracting Information][Data Bases]
-  * [Parking space management][Parking]
+  * [Parking Space Management][Parking]
 * Sprints
   * [BotTest]
 
