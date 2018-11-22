@@ -5,5 +5,5 @@
 |                  |                 |                    | _Facebook_ developer id,                            |
 |                  |                 |                    | _Facebook_ Page                                     |
 | _Google_         | Speech assistant| Google’s Dialogflow|                                                     |
-| _Telegram_       |                 |                    |                                                     |
+| _Telegram_       | Text            | Every other bot service   |         N\A                            |
 | _Azure_          |                 |                    |                                                     | 
