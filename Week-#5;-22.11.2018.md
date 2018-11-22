@@ -26,7 +26,7 @@ User stories & Work division: [here](https://github.com/TechnionYP5779/team1/wik
 | 69               | 90               |                    | Search for databases for the TechnoBot                    |                   
 | 70               | 90               |                    | Learn more about FacebookBot API                          |           
 | 71               | 90               |                    | Learn more about GoogleAssistants API                     |         
-| 72               |                |                    | Learn more about bots implemented over specific language   |            
+| 72               | 120               |                    | Learn more about bots implemented over specific language   |            
 | 73               | 60               |                    | Learn more about Azure Bot Service                         |                              
 | 74               | 30               |                    | Learn more about Telegram Bot API                          |           
 | 75               | 30               |                    | consolidate function unused into interface forget         |          
@@ -96,7 +96,7 @@ User stories & Work division: [here](https://github.com/TechnionYP5779/team1/wik
 | 140              |                 |                    | include a link to sonarqube and lgtm in your readme.md     |
 | 141              | 15                |                    | polish your code: to box(x);                               |
 | 142              |                 |                    | test class should be named XTest                           |
-| 143              |                 |                    | factor out @SuppressWarnings("unused")                     |
+| 143              | 10                |                    | factor out @SuppressWarnings("unused")                     |
 | 144              |                 |                    | Handle lgtm errors\warnings\offers                         |
 | 145              | 60              |                    | Document class robust                                      |
 | 146              | 30                |                    | Document Class list                                        |
@@ -109,7 +109,7 @@ User stories & Work division: [here](https://github.com/TechnionYP5779/team1/wik
 | 153              | 0               |                    | Polish: convert azzert.that(the.max(1, 3, 2), azzert.is(3)) to azzert.that(the.max(1, 3, 2), is(3)) [hint: search for ", azzert.is("                                                           |
 | 154              |                 |                    | Upgrade to Java 11: https://goo.gl/xBf7iR                                                           |
 | 155              | 60               |                    | Unit tests to Separator.java                                                           |
-| 156              |                 |                    | Unit tests for zero.java                                                           |
+| 156              | 10               |                    | Unit tests for zero.java                                                           |
 | 157              | 60               |                    | Unit tests to lisp.java                                                           |
 | 158              |                 |                    | Unit tests to de.java & maybe.java & once.java                                                           |
 | 159              |                 |                    | Unit tests to cCamelCase.java                                                           |
