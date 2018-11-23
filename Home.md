@@ -21,7 +21,7 @@ Hello Team members. Here we will update the schedule for this semester.
 * Week 4:
 * Week 5:
 * Week 6: 
-********************* HANUKKAH! *********************
+* ******************** HANUKKAH! *********************
 * Week 7: Saifun's week off
 * Week 8: Itamar is taking a week off.
 * Week 9:
