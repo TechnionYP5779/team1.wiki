@@ -20,8 +20,8 @@ Hello Team members. Here we will update the schedule for this semester.
 * Week 3:
 * Week 4:
 * Week 5:
-* Week 6: Saifun's week off
-* Week 7:
+* Week 6: 
+* Week 7: Saifun's week off
 * Week 8: Itamar is taking a week off.
 * Week 9:
 * Week 10: Yarin is taking a week off.
