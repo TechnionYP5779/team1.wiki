@@ -23,7 +23,9 @@
     * [Extracting Information][Data Bases]
 * Sprints
   * [Bot test until 28.11][BotTest]
+  * [Bot and Parking until 12.12][December12Sprint]
 
+[December12Sprint]: https://github.com/TechnionYP5779/team1/wiki/Sprint-Parking-&-Bot---12%5C12
 [Parking]: https://github.com/TechnionYP5779/team1/wiki/Parking-Space-Management-Idea
 [BotTest]: https://github.com/TechnionYP5779/team1/wiki/Bot---Test-Sprint
 [home]: https://github.com/TechnionYP5779/team1/wiki 
