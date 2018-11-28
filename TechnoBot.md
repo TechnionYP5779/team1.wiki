@@ -1,4 +1,19 @@
-Our idea is to develop a conversational bot, called the TechnoBot, which will help Technion students with all their school needs!
+Our idea is to develop a conversational bot, called the TechnoBot.
+
+This bot will help Technion students with all their school needs!
+
+--------------------------------------------------------
+In our project we use different platforms :
+
+* _DialogFlow_, lets us convert text using NLP to intents, so we can instantiate matching actions.
+
+* _Azure_, is the platform where our db and webhooks are stored. The azure has a SQL db with the data relevant to our project, and different webhooks that are called upon intents.
+
+* _GoogleActions_ is the SDK used in order to send reacts from db to the user.
+
+* _Eclipse_, so we can program easily.
+
+--------------------------------------------------------
 Some of the features we thought about include:
 1. Reminders about homework assignments and optimization of working distribution
 2. Navigation around the campus - Given the start and end points, the TechnoBot will guide you to find any building, auditorium or cafeteria in the Technion
