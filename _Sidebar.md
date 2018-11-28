@@ -22,7 +22,7 @@
         * [Implementing Bot]
     * [Extracting Information][Data Bases]
 * Sprints
-  * [BotTest][Bot test until 28.11]
+  * [Bot test until 28.11][BotTest]
 
 [Parking]: https://github.com/TechnionYP5779/team1/wiki/Parking-Space-Management-Idea
 [BotTest]: https://github.com/TechnionYP5779/team1/wiki/Bot---Test-Sprint
