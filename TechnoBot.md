@@ -3,6 +3,12 @@ Our idea is to develop a conversational bot, called the TechnoBot.
 This bot will help Technion students with all their school needs!
 
 --------------------------------------------------------
+# Architectures:
+
+![](https://user-images.githubusercontent.com/37834992/48470174-61e3eb80-e7f9-11e8-8854-1fed91fb16ea.png)
+
+As you can see in the image above, the user enter speech or text to the phone - it sends the text into dialogFlow that searched by the training phrases that it got trained by which intent it should invoke. Each intent has a matching webhook that contains different logic. The webhook returns the response to the dialogflow and the google actions that shows the result to the user.
+
 In our project we use different platforms :
 
 * _DialogFlow_, lets us convert text using NLP to intents, so we can instantiate matching actions.
