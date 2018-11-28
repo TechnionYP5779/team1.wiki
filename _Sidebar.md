@@ -19,7 +19,6 @@
         * [Google Bot][Google_BOT]
         * [Telegram Bot][Telegram_BOT]
         * [Azure Bot][Azure_BOT]
-        * [Implementing Bot]
     * [Extracting Information][Data Bases]
 * Sprints
   * [Bot test until 28.11][BotTest]
