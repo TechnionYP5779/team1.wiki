@@ -7,7 +7,8 @@ Please make sure any issue getting opened is getting marked with _**Bot Test**_ 
 
 I've created a develop branch, make sure you work only on it(so that the latest version will appear in master) as described in class.
 
-We will use Dialogflow https://dialogflow.com/ as the platform supported by Google. I've created a new gmail to work on this project with:
+We will use Dialogflow https://dialogflow.com/ as the platform supported by Google. 
+I've created a new gmail to work on this project with:
 mail: technionbot1@gmail.com
 Password will be sent to the relevant members by whatsapp.
 
@@ -26,10 +27,8 @@ Password will be sent to the relevant members by whatsapp.
 - 11. As a user, I would like the bot to inform me (in an intuitive way) about the academic calendar. For instance, the next vacation 
 - 12. As a user I would like to know if a specific course has video in the Technion video system, and if so if it is in the Panopto or the old video server
 --------------------------------------------------------------
-**one week sprint :**
-- 1. As a user I would like to be able to know which homework assignments are due next.
+**one week sprint until 28/11 :**
 - 2. As a user I would like to be able to know the working hours of the Technion businesses without going to them.
-- 3.  As a user I would like to get prerequisit of a specific course, and to know for each course which courses demand him as a prerequisite.
-- 4. As a user I would like to get information about the course
 --------------------------------------------------------------
+
 The issues will be spreaded aroung the TechnionBot Project (Between to do - issue has not yet began. In progress -> Issue is now being done and Done -> This feature is complete )
