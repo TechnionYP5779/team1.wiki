@@ -23,7 +23,7 @@ Hello Team members. Here we will update the schedule for this semester.
 * Week 6: 
 * ******************** HANUKKAH! *********************
 * Week 7: Saifun's week off
-* Week 8: Itamar and Ofie is taking a week off
+* Week 8: Itamar and Ofir is taking a week off
 * Week 9:
 * Week 10: Yarin is taking a week off.
 * Week 11:
