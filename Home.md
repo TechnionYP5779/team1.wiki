@@ -22,10 +22,10 @@ Hello Team members. Here we will update the schedule for this semester.
 * Week 5:
 * Week 6: 
 * ******************** HANUKKAH! *********************
-* Week 7: Saifun's week off
+* Week 7: Saifun and Yarin's week off
 * Week 8: Itamar and Ofir is taking a week off
 * Week 9:
-* Week 10: Yarin is taking a week off.
+* Week 10:
 * Week 11:
 * Week 12:
 * Week 13: Matan, Yoav, and Shai are taking a week off. 
